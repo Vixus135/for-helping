@@ -1,0 +1,1519 @@
+<?xml version="1.0"?>
+<?hwc2hwd version="1.1"?>
+<HWD Version="2.0" xmlns="http://br-automation.com/AR/IO/HWD">
+  <Hardware Family="10" ID="X20BT9100" Modno="7106" UseType="3">
+    <Parameter ID="NeededBus" Value="X2X" />
+    <Parameter ID="InsertParameter" Value="ARIOMasterBus" />
+    <Parameter ID="X2XNodeType" Value="STANDARD" />
+    <Parameter ID="RemoteUpdate" Value="1" Type="UDINT" />
+    <Parameter ID="CanioUsetyp" Value="16" Type="UDINT" />
+    <Parameter ID="CanioLogicalWidth" Value="1" Type="UDINT" />
+    <Resource ID="IO">
+      <Parameter ID="Classcode" Value="0x2000000d" Type="UDINT" />
+      <Channel ID="ModuleOk">
+        <Parameter ID="Ext" Value="/OK" />
+        <Parameter ID="Address" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="SerialNumber">
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="4" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UDINT" />
+      </Channel>
+      <Channel ID="ModuleID">
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="HardwareVariant">
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="12" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="FirmwareVersion">
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="14" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="StatusInput01">
+        <Filter Value="NOT (ARIOMasterBus='CANIO') AND (StatusInfo='on' OR (PowerInfo='on' AND IS_RUNTIME='1'))" />
+        <Parameter ID="Ext" Value="/FIXED" />
+        <Parameter ID="Address" Value="1" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="StatusInput01_CANIO">
+        <Filter Value="ARIOMasterBus='CANIO' AND StatusInfo='on'" />
+        <Parameter ID="Address" Value="0" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="0" Type="UDINT" />
+        <Parameter ID="Name" Value="StatusInput01" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="StatusInput02">
+        <Filter Value="NOT (ARIOMasterBus='CANIO') AND StatusInfo='on'" />
+        <Parameter ID="Ext" Value="/FIXED" />
+        <Parameter ID="Address" Value="1" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="2" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="StatusInput02_CANIO">
+        <Filter Value="ARIOMasterBus='CANIO' AND StatusInfo='on'" />
+        <Parameter ID="Address" Value="0" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="2" Type="UDINT" />
+        <Parameter ID="Name" Value="StatusInput02" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="SupplyVoltage">
+        <Filter Value="NOT (ARIOMasterBus='CANIO') AND PowerInfo='on'" />
+        <Parameter ID="Ext" Value="/FIXED" />
+        <Parameter ID="Address" Value="3" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="SupplyVoltage_CANIO">
+        <Filter Value="ARIOMasterBus='CANIO' AND PowerInfo='on'" />
+        <Parameter ID="Address" Value="4" Type="UDINT" />
+        <Parameter ID="Name" Value="SupplyVoltage" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="Current">
+        <Filter Value="NOT (ARIOMasterBus='CANIO') AND PowerInfo='on' AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/FIXED" />
+        <Parameter ID="Address" Value="2" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="BusModuleId">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0x80000180" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="ModeOfOperation">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0x80000181" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="USINT" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="ModeOfOperationChangeTime">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0xC0000181" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DATE_AND_TIME" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="NrOfResets">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0x80000182" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DINT" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="NrOfResetsChangeTime">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0xC0000182" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DATE_AND_TIME" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="NrOfInits">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0x80000183" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DINT" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="NrOfInitsChangeTime">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0xC0000183" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DATE_AND_TIME" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="NrOfFwUpdates">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0x80000184" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DINT" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="NrOfFwUpdatesChangeTime">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0xC0000184" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DATE_AND_TIME" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="ModuleNoComm">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0x80000185" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DINT" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="ModuleNoCommChangeTime">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0xC0000185" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DATE_AND_TIME" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="ModuleCommError">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0x80000186" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DINT" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="ModuleCommErrorChangeTime">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0xC0000186" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DATE_AND_TIME" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+    </Resource>
+  </Hardware>
+  <Hardware Family="10" ID="80SD100XS.C04X-01" Modno="42880" UseType="3">
+    <Parameter ID="NeededBus" Value="X2X" />
+    <Parameter ID="InsertParameter" Value="ARIOMasterBus" />
+    <Parameter ID="X2XNodeType" Value="STANDARD" />
+    <Parameter ID="RemoteUpdate" Value="1" Type="UDINT" />
+    <Parameter ID="CanioUsetyp" Value="0x20" Type="UDINT" />
+    <Parameter ID="BootTimeNotActive" Value="48000000" Type="UDINT" />
+    <Parameter ID="BootTime" Value="8000000" Type="UDINT" />
+    <Resource ID="IO">
+      <Parameter ID="Classcode" Value="0x2000000d" Type="UDINT" />
+      <Parameter ID="InitScript" Value="&#xD;&#xA;	if (FunctionModel==&quot;Standard&quot;)&#xD;&#xA;	{&#xD;&#xA;		write(ConfigOutput02, 0x0000&#xD;&#xA;		| DeliveryValue==&quot;2&quot; ? 0x0008 : 0x0000&#xD;&#xA;		| DeliveryValue==&quot;4&quot; ? 0x0010 : 0x0000&#xD;&#xA;		| MicrostepResolution==&quot;6 Bit&quot; ? 0x0020 : 0x0000&#xD;&#xA;		| MicrostepResolution==&quot;7 Bit&quot; ? 0x0040 : 0x0000&#xD;&#xA;		| MicrostepResolution==&quot;8 Bit&quot; ? 0x0060 : 0x0000&#xD;&#xA;		| SDCSetTimeEnable==&quot;on&quot; ? 0x4000 : 0x0000&#xD;&#xA;		| SDCInformation==&quot;on&quot; ? 0x8000 : 0x0000&#xD;&#xA;		);&#xD;&#xA;		write(ConfigOutput03, HoldingCurrent01);&#xD;&#xA;		write(ConfigOutput04, RatedCurrent01);&#xD;&#xA;		write(ConfigOutput05, MaximumCurrent01);&#xD;&#xA;		write(ConfigOutput09, Threshold01);&#xD;&#xA;		write(ConfigOutput14, MotorSettlingTime01);&#xD;&#xA;		if (SDCInformation==&quot;on&quot;)&#xD;&#xA;		{&#xD;&#xA;			write(ConfigOutput16, 0x00&#xD;&#xA;			| TriggerEdge01==&quot;falling&quot; ? 0x01 : 0x00&#xD;&#xA;			);&#xD;&#xA;			write(ConfigOutput17, 0x00&#xD;&#xA;			| ReferencingEdge01==&quot;rising&quot; ? 0x02 : 0x00&#xD;&#xA;			| ReferencingEdge01==&quot;falling&quot; ? 0x04 : 0x00&#xD;&#xA;			);&#xD;&#xA;			if(SDCSetTimeEnable==&quot;on&quot;)&#xD;&#xA;			{&#xD;&#xA;				write(DelayedCurrentSwitchOff01, DelayedCurrentSwitchOff01);&#xD;&#xA;			}&#xD;&#xA;		}&#xD;&#xA;		write(StepperLatchSource01, 0x00&#xD;&#xA;		| ReferencingSource01==&quot;DI1&quot; ? 0x00 : 0x00&#xD;&#xA;		| ReferencingSource01==&quot;DI2&quot; ? 0x01 : 0x00&#xD;&#xA;		| ReferencingSource01==&quot;ABR1_R&quot; ? 0x0F : 0x00&#xD;&#xA;		);&#xD;&#xA;		/* ABR Configuration */&#xD;&#xA;		write(ConfigOutput11, 0x0000&#xD;&#xA;		| ReferenceEnable01==&quot;enabledrising&quot; ? 0x0001 : 0x0000&#xD;&#xA;		| ReferenceEnable01==&quot;enabledfalling&quot; ? 0x0002 : 0x0000&#xD;&#xA;		| ReferenceEnable01==&quot;enabledimmediate&quot; ? 0x0003 : 0x0000&#xD;&#xA;		| ReferenceMode01==&quot;reset&quot; ? 0x0004 : 0x0000&#xD;&#xA;		| Visible01==&quot;PosSync01&quot; ? 0x0008 : 0x0000&#xD;&#xA;		);&#xD;&#xA;		write(ConfigOutput13, 0x00&#xD;&#xA;		| BrokenWireDetection01==&quot;AB&quot; ? 0x01 : 0x00&#xD;&#xA;		| BrokenWireDetection01==&quot;ABR&quot; ? 0x02 : 0x00&#xD;&#xA;		);&#xD;&#xA;		write(ABRLatchSource01, 0x00&#xD;&#xA;		| ABRReferencingSource01==&quot;DI1&quot; ? 0x00 : 0x00&#xD;&#xA;		| ABRReferencingSource01==&quot;DI2&quot; ? 0x01 : 0x00&#xD;&#xA;		| ABRReferencingSource01==&quot;ABR1_R&quot; ? 0x0F : 0x00&#xD;&#xA;		);&#xD;&#xA;		write(BrakeConfig01, 0x00&#xD;&#xA;		| BrakeConfig01==&quot;Motor1&quot; ? 0x01 : 0x00&#xD;&#xA;		);&#xD;&#xA;		write(TempEncLimit01, TempEncLimit01);&#xD;&#xA;	}&#xD;&#xA;	if (FunctionModel==&quot;MotionConfiguration&quot;)&#xD;&#xA;	{&#xD;&#xA;		write(ConfigOutput02, 0xC000);&#xD;&#xA;		/* set SDCInformation and SDCSetTimeEnable */&#xD;&#xA;		write(ConfigOutput03, HoldingCurrent01);&#xD;&#xA;		write(ConfigOutput04, RatedCurrent01);&#xD;&#xA;		write(ConfigOutput05, MaximumCurrent01);&#xD;&#xA;		write(ConfigOutput09, Threshold01);&#xD;&#xA;		write(ConfigOutput14, MotorSettlingTime01);&#xD;&#xA;		write(ConfigOutput16, 0x00&#xD;&#xA;		| TriggerEdge01==&quot;falling&quot; ? 0x01 : 0x00&#xD;&#xA;		);&#xD;&#xA;		write(ConfigOutput17, 0x00&#xD;&#xA;		| ReferencingEdge01==&quot;rising&quot; ? 0x02 : 0x00&#xD;&#xA;		| ReferencingEdge01==&quot;falling&quot; ? 0x04 : 0x00&#xD;&#xA;		);&#xD;&#xA;		write(DelayedCurrentSwitchOff01, DelayedCurrentSwitchOff01);&#xD;&#xA;		write(StepperLatchSource01, 0x00&#xD;&#xA;		| ReferencingSource01==&quot;DI1&quot; ? 0x00 : 0x00&#xD;&#xA;		| ReferencingSource01==&quot;DI2&quot; ? 0x01 : 0x00&#xD;&#xA;		| ReferencingSource01==&quot;ABR1_R&quot; ? 0x0F : 0x00&#xD;&#xA;		);&#xD;&#xA;		/* ABR Configuration */&#xD;&#xA;		write(ConfigOutput11, 0x0000&#xD;&#xA;		| ReferenceEnable01==&quot;enabledrising&quot; ? 0x0001 : 0x0000&#xD;&#xA;		| ReferenceEnable01==&quot;enabledfalling&quot; ? 0x0002 : 0x0000&#xD;&#xA;		| ReferenceEnable01==&quot;enabledimmediate&quot; ? 0x0003 : 0x0000&#xD;&#xA;		| ReferenceMode01==&quot;reset&quot; ? 0x0004 : 0x0000&#xD;&#xA;		| Visible01==&quot;PosSync01&quot; ? 0x0008 : 0x0000&#xD;&#xA;		);&#xD;&#xA;		write(ConfigOutput13, 0x00&#xD;&#xA;		| BrokenWireDetection01==&quot;AB&quot; ? 0x01 : 0x00&#xD;&#xA;		| BrokenWireDetection01==&quot;ABR&quot; ? 0x02 : 0x00&#xD;&#xA;		);&#xD;&#xA;		write(ABRLatchSource01, 0x00&#xD;&#xA;		| ABRReferencingSource01==&quot;DI1&quot; ? 0x00 : 0x00&#xD;&#xA;		| ABRReferencingSource01==&quot;DI2&quot; ? 0x01 : 0x00&#xD;&#xA;		| ABRReferencingSource01==&quot;ABR1_R&quot; ? 0x0F : 0x00&#xD;&#xA;		);&#xD;&#xA;		write(BrakeConfig01, 0x00&#xD;&#xA;		| BrakeConfig01==&quot;Motor1&quot; ? 0x01 : 0x00&#xD;&#xA;		);&#xD;&#xA;		write(TempEncLimit01, TempEncLimit01);&#xD;&#xA;	}&#xD;&#xA;	if (FunctionModel==&quot;Ramp&quot;)&#xD;&#xA;	{&#xD;&#xA;		write(ConfigOutput03a, HoldingCurrent01);&#xD;&#xA;		write(ConfigOutput04a, RatedCurrent01);&#xD;&#xA;		write(ConfigOutput05a, MaximumCurrent01);&#xD;&#xA;		write(FullStepThreshold01, FullStepThreshold01_conf);&#xD;&#xA;		write(MaxSpeed01pos,MaxSpeed01pos_conf);&#xD;&#xA;		write(MaxAcc01,MaxAcc01_conf);&#xD;&#xA;		write(MaxDec01,MaxDec01_conf);&#xD;&#xA;		write(RevLoop01,RevLoop01_conf);&#xD;&#xA;		write(FixedPos01a,FixedPos01a_conf);&#xD;&#xA;		write(FixedPos01b,FixedPos01b_conf);&#xD;&#xA;		write(RefSpeed01,RefSpeed01_conf);&#xD;&#xA;		write(JoltTime01,JoltTime01_conf);&#xD;&#xA;		if(RefConfig01_selector == &quot;neg. edge&quot;)&#xD;&#xA;		{&#xD;&#xA;			if(RefConfig01_source_selector == &quot;digital input&quot;)&#xD;&#xA;			{&#xD;&#xA;				write(RefConfig01, 0x82);&#xD;&#xA;			}&#xD;&#xA;			else if(RefConfig01_source_selector == &quot;R input&quot;)&#xD;&#xA;			{&#xD;&#xA;				write(RefConfig01, 0x84);&#xD;&#xA;			}&#xD;&#xA;			else if(RefConfig01_source_selector == &quot;digital input ext&quot;)&#xD;&#xA;			{&#xD;&#xA;				write(RefConfig01, 0x86);&#xD;&#xA;			}&#xD;&#xA;		}&#xD;&#xA;		else if(RefConfig01_selector == &quot;pos. edge&quot;)&#xD;&#xA;		{&#xD;&#xA;			if(RefConfig01_source_selector == &quot;digital input&quot;)&#xD;&#xA;			{&#xD;&#xA;				write(RefConfig01, 0x83);&#xD;&#xA;			}&#xD;&#xA;			else if(RefConfig01_source_selector == &quot;R input&quot;)&#xD;&#xA;			{&#xD;&#xA;				write(RefConfig01, 0x85);&#xD;&#xA;			}&#xD;&#xA;			else if(RefConfig01_source_selector == &quot;digital input ext&quot;)&#xD;&#xA;			{&#xD;&#xA;				write(RefConfig01, 0x87);&#xD;&#xA;			}&#xD;&#xA;		}&#xD;&#xA;		else if(RefConfig01_selector == &quot;unconditional&quot;)&#xD;&#xA;		{&#xD;&#xA;			write(RefConfig01, 0x80);&#xD;&#xA;		}&#xD;&#xA;		write(GeneralConfig01, 0x00&#xD;&#xA;		| EnhancedControlword01==&quot;on&quot; ? 0x01 : 0x00&#xD;&#xA;		| MPGenCycleIdx01==&quot;10ms&quot; ? 0x02 : 0x00&#xD;&#xA;		| MPGenCycleIdx01==&quot;5ms&quot; ? 0x04 : 0x00 );&#xD;&#xA;		write(LimitSwitchConfig01, 0x00&#xD;&#xA;		| NegLimitSwitch01==&quot;low_active&quot; ? 0x01 : 0x00&#xD;&#xA;		| NegLimitSwitch01==&quot;high_active&quot; ? 0x03 : 0x00&#xD;&#xA;		| PosLimitSwitch01==&quot;low_active&quot; ? 0x04 : 0x00&#xD;&#xA;		| PosLimitSwitch01==&quot;high_active&quot; ? 0x0C : 0x00&#xD;&#xA;		| DirectionControl01==&quot;on&quot; ? 0x80 : 0x00 );&#xD;&#xA;		write(PositionLimitMin01, PositionLimitMin01);&#xD;&#xA;		write(PositionLimitMax01, PositionLimitMax01);&#xD;&#xA;		write(BrakeConfig01, 0x00&#xD;&#xA;		| BrakeConfig01==&quot;Motor1&quot; ? 0x01 : 0x00&#xD;&#xA;		);&#xD;&#xA;		write(TempEncLimit01, TempEncLimit01);&#xD;&#xA;	}&#xD;&#xA;	if (FunctionModel==&quot;CANIOBusController&quot;)&#xD;&#xA;	{&#xD;&#xA;		write(ConfigOutput03a, HoldingCurrent01);&#xD;&#xA;		write(ConfigOutput04a, RatedCurrent01);&#xD;&#xA;		write(ConfigOutput05a, MaximumCurrent01);&#xD;&#xA;		write(FullStepThreshold01, FullStepThreshold01_conf);&#xD;&#xA;		write(MaxSpeed01pos,MaxSpeed01pos_conf);&#xD;&#xA;		write(MaxAcc01,MaxAcc01_conf);&#xD;&#xA;		write(MaxDec01,MaxDec01_conf);&#xD;&#xA;		write(RevLoop01,RevLoop01_conf);&#xD;&#xA;		write(FixedPos01a,FixedPos01a_conf);&#xD;&#xA;		write(FixedPos01b,FixedPos01b_conf);&#xD;&#xA;		write(RefSpeed01,RefSpeed01_conf);&#xD;&#xA;		write(JoltTime01,JoltTime01_conf);&#xD;&#xA;		if(RefConfig01_selector == &quot;neg. edge&quot;)&#xD;&#xA;		{&#xD;&#xA;			if(RefConfig01_source_selector == &quot;digital input&quot;)&#xD;&#xA;			{&#xD;&#xA;				write(RefConfig01, 0x82);&#xD;&#xA;			}&#xD;&#xA;			else if(RefConfig01_source_selector == &quot;R input&quot;)&#xD;&#xA;			{&#xD;&#xA;				write(RefConfig01, 0x84);&#xD;&#xA;			}&#xD;&#xA;			else if(RefConfig01_source_selector == &quot;digital input ext&quot;)&#xD;&#xA;			{&#xD;&#xA;				write(RefConfig01, 0x86);&#xD;&#xA;			}&#xD;&#xA;		}&#xD;&#xA;		else if(RefConfig01_selector == &quot;pos. edge&quot;)&#xD;&#xA;		{&#xD;&#xA;			if(RefConfig01_source_selector == &quot;digital input&quot;)&#xD;&#xA;			{&#xD;&#xA;				write(RefConfig01, 0x83);&#xD;&#xA;			}&#xD;&#xA;			else if(RefConfig01_source_selector == &quot;R input&quot;)&#xD;&#xA;			{&#xD;&#xA;				write(RefConfig01, 0x85);&#xD;&#xA;			}&#xD;&#xA;			else if(RefConfig01_source_selector == &quot;digital input ext&quot;)&#xD;&#xA;			{&#xD;&#xA;				write(RefConfig01, 0x87);&#xD;&#xA;			}&#xD;&#xA;		}&#xD;&#xA;		else if(RefConfig01_selector == &quot;unconditional&quot;)&#xD;&#xA;		{&#xD;&#xA;			write(RefConfig01, 0x80);&#xD;&#xA;		}&#xD;&#xA;		write(GeneralConfig01, 0x00&#xD;&#xA;		| EnhancedControlword01==&quot;on&quot; ? 0x01 : 0x00&#xD;&#xA;		| MPGenCycleIdx01==&quot;10ms&quot; ? 0x02 : 0x00&#xD;&#xA;		| MPGenCycleIdx01==&quot;5ms&quot; ? 0x04 : 0x00 );&#xD;&#xA;		write(LimitSwitchConfig01, 0x00&#xD;&#xA;		| NegLimitSwitch01==&quot;low_active&quot; ? 0x01 : 0x00&#xD;&#xA;		| NegLimitSwitch01==&quot;high_active&quot; ? 0x03 : 0x00&#xD;&#xA;		| PosLimitSwitch01==&quot;low_active&quot; ? 0x04 : 0x00&#xD;&#xA;		| PosLimitSwitch01==&quot;high_active&quot; ? 0x0C : 0x00&#xD;&#xA;		| DirectionControl01==&quot;on&quot; ? 0x80 : 0x00 );&#xD;&#xA;		write(PositionLimitMin01, PositionLimitMin01);&#xD;&#xA;		write(PositionLimitMax01, PositionLimitMax01);&#xD;&#xA;		write(BrakeConfig01, 0x00&#xD;&#xA;		| BrakeConfig01==&quot;Motor1&quot; ? 0x01 : 0x00&#xD;&#xA;		);&#xD;&#xA;		write(TempEncLimit01, TempEncLimit01);&#xD;&#xA;	}&#xD;&#xA;" />
+      <Channel ID="ModuleOk">
+        <Parameter ID="Ext" Value="/OK" />
+        <Parameter ID="Address" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="StaleData">
+        <Parameter ID="Ext" Value="/OK" />
+        <Parameter ID="Address" Value="0" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="1" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="SerialNumber">
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="4" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UDINT" />
+      </Channel>
+      <Channel ID="ModuleID">
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="HardwareVariant">
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="12" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="FirmwareVersion">
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="14" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="LifeCnt">
+        <Filter Value="LifeCntSupported='yes' AND FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="73" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="SINT" />
+      </Channel>
+      <Channel ID="Motor1Step0">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="16" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="Motor1Step1">
+        <Filter Value="FunctionModel='Standard' AND (DeliveryValue='2' OR DeliveryValue='4') AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="18" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="Motor1Step2">
+        <Filter Value="FunctionModel='Standard' AND DeliveryValue='4' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="20" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="Motor1Step3">
+        <Filter Value="FunctionModel='Standard' AND DeliveryValue='4' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="22" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="StartLatch01">
+        <Filter Value="FunctionModel='Standard' AND SensorlessMode='off' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="76" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="TriggerEdgePos01">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="76" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="1" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="TriggerEdgeNeg01">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="76" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="2" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="StartTrigger01">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="78" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="1" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="TriggerEdge01">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="78" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="StatusOutput14">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off' AND IS_RUNTIME='1'" />
+        <Parameter ID="Address" Value="54" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="ClearError01">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="54" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="DigitalOutput01">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="54" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="7" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="StatusOutput15">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off' AND IS_RUNTIME='1'" />
+        <Parameter ID="Address" Value="154" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="ActivateReferencing03">
+        <Filter Value="(FunctionModel='Standard') AND (ReferenceEnable01='enabledrising' OR ReferenceEnable01='enabledfalling' OR ReferenceEnable01='enabledimmediate') AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="154" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="ModulePowerSupplyError">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="13" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="UZKStatus">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="15" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="Enable">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="14" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="Position1Sync">
+        <Filter Value="FunctionModel='Standard' AND SensorlessMode='off' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="Position1Latched">
+        <Filter Value="FunctionModel='Standard' AND (NOT (Visible01='PosSync01') OR ((NOT (ReferenceEnable01='disabled')) AND (Visible01='PosSync01') AND (ReferenceMode01='latch'))) AND SensorlessMode='off' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="60" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="EncOk01">
+        <Filter Value="FunctionModel='Standard' AND Visible01='PosSync01' AND SensorlessMode='off' AND LifeCntSupported='yes' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="10" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="EncOk01">
+        <Filter Value="FunctionModel='Standard' AND (NOT (Visible01='PosSync01')) AND SensorlessMode='off' AND LifeCntSupported='yes' AND SDCInformation='off'" />
+        <Parameter ID="Ext" Value="/OK" />
+        <Parameter ID="Address" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="StepperLatchStatus">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off' AND IS_RUNTIME='1'" />
+        <Parameter ID="Address" Value="72" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="DigitalInput01">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="72" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="4" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="DigitalInput02">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="72" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="5" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="Error">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off' AND IS_RUNTIME='1'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="DrvOk01">
+        <Filter Value="LifeCntSupported='yes' AND FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="8" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="OvertemperatureError01">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="1" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="CurrentError01">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="2" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="OvercurrentError01">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="3" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="usSinceTrigger01">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="68" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="LatchDone01">
+        <Filter Value="FunctionModel='Standard' AND SensorlessMode='off' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="72" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="1" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="LatchInput01">
+        <Filter Value="FunctionModel='Standard' AND SensorlessMode='off' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="72" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="TriggerInput01">
+        <Filter Value="FunctionModel='Standard' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="72" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="4" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="PosVal03">
+        <Filter Value="(FunctionModel='Standard' AND SDCInformation='off') AND Visible01='PosVal03' AND SensorlessMode='off'" />
+        <Parameter ID="Address" Value="130" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="PosVal03">
+        <Filter Value="(FunctionModel='Standard' AND SDCInformation='off') AND IS_RUNTIME='1' AND NOT (Visible01='PosVal03' AND SensorlessMode='off')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="130" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="LatchVal03">
+        <Filter Value="(FunctionModel='Standard' AND SDCInformation='off') AND (ReferenceEnable01='enabledrising' OR ReferenceEnable01='enabledfalling' OR ReferenceEnable01='enabledimmediate') AND ReferenceMode01='latch' AND Visible01='PosVal03' AND SensorlessMode='off'" />
+        <Parameter ID="Address" Value="134" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="LatchVal03">
+        <Filter Value="(FunctionModel='Standard' AND SDCInformation='off') AND IS_RUNTIME='1' AND NOT ((ReferenceEnable01='enabledrising' OR ReferenceEnable01='enabledfalling' OR ReferenceEnable01='enabledimmediate') AND ReferenceMode01='latch' AND Visible01='PosVal03' AND SensorlessMode='off')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="134" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="LatchDone03">
+        <Filter Value="FunctionModel='Standard' AND (ReferenceEnable01='enabledrising' OR ReferenceEnable01='enabledfalling' OR ReferenceEnable01='enabledimmediate') AND (ReferenceMode01='latch') AND SensorlessMode='off' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="72" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="6" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="EncOk03">
+        <Filter Value="FunctionModel='Standard' AND Visible01='PosVal03' AND SensorlessMode='off' AND LifeCntSupported='yes' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="10" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="EncoderPowerSupplyError">
+        <Filter Value="FunctionModel='Standard' AND SensorlessMode='off' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="11" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="IncrementalEncoderOk01">
+        <Filter Value="FunctionModel='Standard' AND SensorlessMode='off' AND (BrokenWireDetection01='AB' OR BrokenWireDetection01='ABR') AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="10" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="IncrementalEncoderOk01">
+        <Filter Value="FunctionModel='Standard' AND SensorlessMode='off' AND BrokenWireDetection01='off' AND SDCInformation='off'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="10" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="LifeCnt">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="73" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="SINT" />
+      </Channel>
+      <Channel ID="StatusOutput14">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Address" Value="54" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="SetTime01">
+        <Filter Value="((FunctionModel='Standard' AND SDCSetTimeEnable='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="328" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="Motor1Step0">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="16" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="StatusOutput17">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Address" Value="318" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="DriveEnable01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="318" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="BoostCurrent01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="318" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="1" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="StandstillCurrent01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="318" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="2" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="ClearError01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="54" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="DrvOk01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="8" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="OvertemperatureError01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="1" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="CurrentError01">
+        <Filter Value="(FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="2" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="OvercurrentError01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="3" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="ActPos01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND (NOT (Visible01='PosSync01')) AND SensorlessMode='off'" />
+        <Parameter ID="Address" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="RefPulsePos01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND (NOT (Visible01='PosSync01')) AND SensorlessMode='off'" />
+        <Parameter ID="Address" Value="300" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="RefPulseCnt01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND (NOT (Visible01='PosSync01')) AND SensorlessMode='off'" />
+        <Parameter ID="Address" Value="308" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="SINT" />
+      </Channel>
+      <Channel ID="EncOk01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND (NOT (Visible01='PosSync01')) AND SensorlessMode='off'" />
+        <Parameter ID="Ext" Value="/OK" />
+        <Parameter ID="Address" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="ActTime01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND (NOT (Visible01='PosSync01')) AND SensorlessMode='off'" />
+        <Parameter ID="Address" Value="324" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="ActPos01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND Visible01='PosSync01' AND SensorlessMode='off'" />
+        <Parameter ID="Address" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="RefPulsePos01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND Visible01='PosSync01' AND SensorlessMode='off'" />
+        <Parameter ID="Address" Value="304" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="RefPulseCnt01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND Visible01='PosSync01' AND SensorlessMode='off'" />
+        <Parameter ID="Address" Value="310" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="SINT" />
+      </Channel>
+      <Channel ID="EncOk01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND Visible01='PosSync01' AND SensorlessMode='off'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="10" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="ActTime01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND Visible01='PosSync01' AND SensorlessMode='off'" />
+        <Parameter ID="Address" Value="324" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="TriggerTime01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="312" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="TriggerCnt01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="326" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="SINT" />
+      </Channel>
+      <Channel ID="DigitalInput01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="72" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="4" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="DigitalInput02">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="72" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="5" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="DigitalOutput01">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="54" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="7" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="Error">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="ModulePowerSupplyError">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="13" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="UZKStatus">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="15" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="Enable">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration')" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="14" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="StatusOutput15">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Address" Value="154" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="ActivateReferencing03">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND (ReferenceEnable01='enabledrising' OR ReferenceEnable01='enabledfalling' OR ReferenceEnable01='enabledimmediate') AND (Visible01='disabled' OR Visible01='PosVal03')" />
+        <Parameter ID="Address" Value="154" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="PosVal03">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND Visible01='PosVal03' AND SensorlessMode='off'" />
+        <Parameter ID="Address" Value="130" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="PosVal03">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1' AND NOT (Visible01='PosVal03' AND SensorlessMode='off')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="130" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="LatchVal03">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND (ReferenceEnable01='enabledrising' OR ReferenceEnable01='enabledfalling' OR ReferenceEnable01='enabledimmediate') AND ReferenceMode01='latch' AND Visible01='PosVal03' AND SensorlessMode='off'" />
+        <Parameter ID="Address" Value="134" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="LatchVal03">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1' AND NOT ((ReferenceEnable01='enabledrising' OR ReferenceEnable01='enabledfalling' OR ReferenceEnable01='enabledimmediate') AND ReferenceMode01='latch' AND Visible01='PosVal03' AND SensorlessMode='off')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="134" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="LatchDone03">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND (ReferenceEnable01='enabledrising' OR ReferenceEnable01='enabledfalling' OR ReferenceEnable01='enabledimmediate') AND (Visible01='disabled' OR Visible01='PosVal03') AND SensorlessMode='off'" />
+        <Parameter ID="Address" Value="72" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="6" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="EncOk03">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND (Visible01='disabled' OR Visible01='PosVal03') AND SensorlessMode='off'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="10" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="EncoderPowerSupplyError">
+        <Filter Value="((FunctionModel='Standard' AND SDCInformation='on') OR FunctionModel='MotionConfiguration') AND SensorlessMode='off'" />
+        <Parameter ID="Address" Value="10" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="11" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="Motoridentification01">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="12" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="ConfigOutput02">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="46" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="ConfigOutput03">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="33" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="ConfigOutput04">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="34" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="ConfigOutput05">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="35" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="Temperature">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="80" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="SINT" />
+      </Channel>
+      <Channel ID="MotorIdentTrigger">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="81" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="ConfigOutput09">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="84" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="CoolerTemperature">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="88" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="SINT" />
+      </Channel>
+      <Channel ID="UZKVoltage">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="90" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="StepperLatchConfig">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="76" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="TriggerConfig">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="78" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="ConfigOutput11">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="155" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="ABRInputs">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="156" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="ConfigOutput13">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="158" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="StepperLatchSource01">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="77" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="ABRLatchSource01">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="159" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="TempEnc01">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="160" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="SINT" />
+      </Channel>
+      <Channel ID="TempEncLimit01">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="162" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="SINT" />
+      </Channel>
+      <Channel ID="ConfigOutput14">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="320" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="ConfigOutput16">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="322" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="ConfigOutput17">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="323" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="DelayedCurrentSwitchOff01">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="332" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="BrakeConfig01">
+        <Filter Value="(FunctionModel='Standard' OR FunctionModel='MotionConfiguration') AND IS_RUNTIME='1'" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="334" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="AbsPos01">
+        <Filter Value="FunctionModel='CANIOBusController' OR FunctionModel='Ramp'" />
+        <Parameter ID="Address" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="DINT" />
+      </Channel>
+      <Channel ID="MpGenControl01">
+        <Filter Value="FunctionModel='CANIOBusController' OR FunctionModel='Ramp'" />
+        <Parameter ID="Address" Value="4" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="MpGenMode01">
+        <Filter Value="FunctionModel='CANIOBusController' OR FunctionModel='Ramp'" />
+        <Parameter ID="Address" Value="6" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="SINT" />
+      </Channel>
+      <Channel ID="MpGenBrake01">
+        <Filter Value="FunctionModel='CANIOBusController' OR FunctionModel='Ramp'" />
+        <Parameter ID="Address" Value="7" Type="UDINT" />
+        <Parameter ID="BitOffset" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="BOOL" />
+      </Channel>
+      <Channel ID="AbsPos01ActVal">
+        <Filter Value="FunctionModel='CANIOBusController' OR FunctionModel='Ramp'" />
+        <Parameter ID="Address" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DINT" />
+      </Channel>
+      <Channel ID="MpGenStatus01">
+        <Filter Value="FunctionModel='CANIOBusController' OR FunctionModel='Ramp'" />
+        <Parameter ID="Address" Value="4" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="InputStatus">
+        <Filter Value="FunctionModel='CANIOBusController' OR FunctionModel='Ramp'" />
+        <Parameter ID="Address" Value="6" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="Motoridentification01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="84" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="ConfigOutput03a">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="48" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="ConfigOutput04a">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="49" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="ConfigOutput05a">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="50" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="Temperature">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="46" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="SINT" />
+      </Channel>
+      <Channel ID="MaxSpeed01pos">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="52" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="MaxAcc01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="54" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="MaxDec01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="56" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="RevLoop01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="58" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="INT" />
+      </Channel>
+      <Channel ID="FixedPos01a">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="60" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="DINT" />
+      </Channel>
+      <Channel ID="FixedPos01b">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="64" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="DINT" />
+      </Channel>
+      <Channel ID="RefSpeed01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="68" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="RefConfig01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="70" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="SINT" />
+      </Channel>
+      <Channel ID="RefPos01CyclicCounter">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="86" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DINT" />
+      </Channel>
+      <Channel ID="AbsPos1ActValAcyclic">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="90" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DINT" />
+      </Channel>
+      <Channel ID="FullStepThreshold01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="72" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="ControlReadback01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="80" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="ModeReadback01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="82" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="SINT" />
+      </Channel>
+      <Channel ID="ErrorCode01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="98" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="JoltTime01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="75" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="CoolerTemperature">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="44" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="SINT" />
+      </Channel>
+      <Channel ID="UZKVoltage">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="42" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+      </Channel>
+      <Channel ID="RefPos01AcyclicCounter">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="94" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DINT" />
+      </Channel>
+      <Channel ID="GeneralConfig01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="208" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="LimitSwitchConfig01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="209" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="BrakeConfig01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="211" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="USINT" />
+      </Channel>
+      <Channel ID="PositionLimitMin01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="212" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="DINT" />
+      </Channel>
+      <Channel ID="PositionLimitMax01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="220" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="DINT" />
+      </Channel>
+      <Channel ID="TempEnc01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="100" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="SINT" />
+      </Channel>
+      <Channel ID="TempEncLimit01">
+        <Filter Value="IS_RUNTIME='1' AND (FunctionModel='CANIOBusController' OR FunctionModel='Ramp')" />
+        <Parameter ID="Ext" Value="/NOTCYCLIC" />
+        <Parameter ID="Address" Value="76" Type="UDINT" />
+        <Parameter ID="Direction" Value="OUT" />
+        <Parameter ID="Type" Value="SINT" />
+      </Channel>
+      <Channel ID="BusModuleId">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0x80000180" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="ModeOfOperation">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0x80000181" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="USINT" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="ModeOfOperationChangeTime">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0xC0000181" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DATE_AND_TIME" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="NrOfResets">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0x80000182" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DINT" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="NrOfResetsChangeTime">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0xC0000182" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DATE_AND_TIME" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="NrOfInits">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0x80000183" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DINT" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="NrOfInitsChangeTime">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0xC0000183" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DATE_AND_TIME" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="NrOfFwUpdates">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0x80000184" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DINT" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="NrOfFwUpdatesChangeTime">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0xC0000184" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DATE_AND_TIME" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="ModuleNoComm">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0x80000185" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DINT" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="ModuleNoCommChangeTime">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0xC0000185" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DATE_AND_TIME" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="ModuleCommError">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0x80000186" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DINT" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+      <Channel ID="ModuleCommErrorChangeTime">
+        <Filter Value="NOT (ARIOMasterBus='CANIO')" />
+        <Parameter ID="Ext" Value="/INFO" />
+        <Parameter ID="Address" Value="0xC0000186" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DATE_AND_TIME" />
+        <Parameter ID="Diagnose" Value="/DIAG" />
+      </Channel>
+    </Resource>
+  </Hardware>
+  <Hardware Family="10" ID="X20CP1485-1" Modno="41643" UseType="1">
+    <Parameter ID="Transparent" Value="1" Type="UDINT" />
+    <Parameter ID="HwcCpuSlot" Value="0" Type="UDINT" />
+    <Parameter ID="HwcCpuStation" Value="0" Type="UDINT" />
+    <Parameter ID="HwcShortName" Value="CP1485" />
+    <Parameter ID="ArModno" Value="7960" Type="UDINT" />
+    <Resource ID="IO">
+      <Parameter ID="Transparent" Value="1" Type="UDINT" />
+      <Parameter ID="Classcode" Value="0x20000022" Type="UDINT" />
+      <Parameter ID="ARIOMaster" Value="1" Type="UDINT" />
+      <Channel ID="SerialNumber">
+        <Parameter ID="Ext" Value="/HW" />
+        <Parameter ID="Address" Value="0" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UDINT" />
+        <Parameter ID="ChannelType" Value="SerialNumber" />
+      </Channel>
+      <Channel ID="ModuleID">
+        <Parameter ID="Ext" Value="/HW" />
+        <Parameter ID="Address" Value="1" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+        <Parameter ID="ChannelType" Value="ModuleID" />
+      </Channel>
+      <Channel ID="ModeSwitch">
+        <Parameter ID="Ext" Value="/HW" />
+        <Parameter ID="Address" Value="2" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="USINT" />
+        <Parameter ID="ChannelType" Value="Mode" />
+      </Channel>
+      <Channel ID="BatteryStatusCPU">
+        <Parameter ID="Ext" Value="/HW" />
+        <Parameter ID="Address" Value="3" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="USINT" />
+        <Parameter ID="ChannelType" Value="Battery" />
+        <Parameter ID="BatteryDetectionMethod" Value="1" Type="UDINT" />
+        <Parameter ID="Ordinal" Value="2" Type="UDINT" />
+      </Channel>
+      <Channel ID="TemperatureCPU">
+        <Parameter ID="Ext" Value="/HW" />
+        <Parameter ID="Address" Value="4" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+        <Parameter ID="ChannelType" Value="Temp" />
+        <Parameter ID="Ordinal" Value="1" Type="UDINT" />
+      </Channel>
+      <Channel ID="TemperatureENV">
+        <Parameter ID="Ext" Value="/HW" />
+        <Parameter ID="Address" Value="5" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="UINT" />
+        <Parameter ID="ChannelType" Value="Temp" />
+        <Parameter ID="Ordinal" Value="2" Type="UDINT" />
+      </Channel>
+      <Channel ID="SystemTime">
+        <Parameter ID="Ext" Value="/HW" />
+        <Parameter ID="Address" Value="9" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="DINT" />
+        <Parameter ID="ChannelType" Value="SystemTime" />
+      </Channel>
+      <Channel ID="StatusInput01">
+        <Parameter ID="Ext" Value="/HW" />
+        <Parameter ID="Address" Value="8" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="BOOL" />
+        <Parameter ID="ChannelType" Value="StatusInput" />
+        <Parameter ID="Ordinal" Value="2" Type="UDINT" />
+      </Channel>
+      <Channel ID="IF2.NodeSwitch">
+        <Parameter ID="Ext" Value="/HW" />
+        <Parameter ID="Address" Value="6" Type="UDINT" />
+        <Parameter ID="Direction" Value="IN" />
+        <Parameter ID="Type" Value="USINT" />
+        <Parameter ID="ChannelType" Value="Node" />
+        <Parameter ID="Device" Value="PCI.IF2" />
+      </Channel>
+    </Resource>
+    <Resource ID="IF1">
+      <Parameter ID="IoBase0" Value="0x3f8" Type="UDINT" />
+      <Parameter ID="Interrupt" Value="4" Type="UDINT" />
+      <Parameter ID="Classcode" Value="0x02000700" Type="UDINT" />
+    </Resource>
+    <Resource ID="PCI">
+      <Parameter ID="Transparent" Value="1" Type="UDINT" />
+      <Parameter ID="Classcode" Value="0x20000000" Type="UDINT" />
+      <Parameter ID="OfferedBus" Value="X20PCI" />
+      <Parameter ID="BusPrefix" Value="SS" />
+      <Parameter ID="BusMinSlot" Value="1" Type="UDINT" />
+      <Parameter ID="BusMaxSlot" Value="1" Type="UDINT" />
+      <Slot ID="SS1">
+        <Parameter ID="BusAddress" Value="0x0d" Type="UDINT" />
+      </Slot>
+      <Resource ID="SRAMIO">
+        <Parameter ID="BusAddress" Value="0x12" Type="UDINT" />
+        <Parameter ID="Transparent" Value="1" Type="UDINT" />
+        <Resource ID="SRAM">
+          <Parameter ID="PCIFuncNo" Value="0" Type="UDINT" />
+        </Resource>
+        <Resource ID="SYSIO">
+          <Parameter ID="PCIFuncNo" Value="1" Type="UDINT" />
+        </Resource>
+      </Resource>
+      <Resource ID="IF2">
+        <Parameter ID="BusAddress" Value="0x14" Type="UDINT" />
+        <Parameter ID="PCIFuncNo" Value="0" Type="UDINT" />
+        <Parameter ID="MemEnable" Value="0" Type="UDINT" />
+        <Parameter ID="NodeDetectionMethod" Value="5" Type="UDINT" />
+        <Parameter ID="OfferedBus" Value="ETHERNET" />
+      </Resource>
+      <Resource ID="METAUSB">
+        <Parameter ID="BusAddress" Value="0x7" Type="UDINT" />
+        <Parameter ID="Transparent" Value="1" Type="UDINT" />
+        <Resource ID="METAFUNC0">
+          <Parameter ID="PCIFuncNo" Value="0" Type="UDINT" />
+          <Parameter ID="MemEnable" Value="0" Type="UDINT" />
+          <Parameter ID="Transparent" Value="1" Type="UDINT" />
+        </Resource>
+        <Resource ID="METAFUNC1">
+          <Parameter ID="PCIFuncNo" Value="1" Type="UDINT" />
+          <Parameter ID="MemEnable" Value="0" Type="UDINT" />
+          <Parameter ID="Transparent" Value="1" Type="UDINT" />
+        </Resource>
+        <Resource ID="METAFUNC2">
+          <Parameter ID="PCIFuncNo" Value="2" Type="UDINT" />
+          <Parameter ID="MemEnable" Value="0" Type="UDINT" />
+          <Parameter ID="Transparent" Value="1" Type="UDINT" />
+          <Resource ID="IF4">
+            <Parameter ID="OfferedBus" Value="USB" />
+            <Parameter ID="PortNo" Value="0" Type="UDINT" />
+          </Resource>
+          <Resource ID="IF5">
+            <Parameter ID="OfferedBus" Value="USB" />
+            <Parameter ID="PortNo" Value="1" Type="UDINT" />
+          </Resource>
+        </Resource>
+        <Resource ID="METAFUNC3">
+          <Parameter ID="PCIFuncNo" Value="3" Type="UDINT" />
+          <Parameter ID="MemEnable" Value="0" Type="UDINT" />
+          <Parameter ID="Transparent" Value="1" Type="UDINT" />
+        </Resource>
+      </Resource>
+      <Resource ID="PLKX2X">
+        <Parameter ID="BusAddress" Value="0x13" Type="UDINT" />
+        <Parameter ID="Transparent" Value="1" Type="UDINT" />
+        <Resource ID="IF3">
+          <Parameter ID="FirmwareFile" Value="41643b0.epl" />
+          <Parameter ID="PCIFuncNo" Value="0" Type="UDINT" />
+          <Parameter ID="OfferedBus" Value="P2IF" />
+          <Parameter ID="InterfaceType" Value="POWERLINK" />
+          <Parameter ID="MemEnable" Value="0" Type="UDINT" />
+          <Parameter ID="MemEnableIfArio" Value="1" Type="UDINT" />
+          <Parameter ID="IOSuffix" Value=":PLK.BUS" />
+          <Resource ID="ETH">
+            <Parameter ID="Transparent" Value="1" Type="UDINT" />
+            <Parameter ID="Classcode" Value="0x00000200" Type="UDINT" />
+            <Parameter ID="AutoPlug" Value="1" Type="UDINT" />
+            <Parameter ID="OfferedBus" Value="ETHERNET" />
+          </Resource>
+          <Channel ID="NodeSwitch">
+            <Parameter ID="Ext" Value="/INFO" />
+            <Parameter ID="Address" Value="0x80000019" Type="UDINT" />
+            <Parameter ID="Direction" Value="IN" />
+            <Parameter ID="Type" Value="USINT" />
+          </Channel>
+          <Channel ID="LinkOk">
+            <Parameter ID="Ext" Value="/INFO" />
+            <Parameter ID="Address" Value="0x8000001A" Type="UDINT" />
+            <Parameter ID="BitOffset" Value="0" Type="UDINT" />
+            <Parameter ID="Direction" Value="IN" />
+            <Parameter ID="Type" Value="BOOL" />
+          </Channel>
+        </Resource>
+        <Resource ID="IF6">
+          <Parameter ID="PCIFuncNo" Value="1" Type="UDINT" />
+          <Parameter ID="OfferedBus" Value="X2XIF" />
+          <Parameter ID="InterfaceType" Value="X2X" />
+          <Parameter ID="MemEnable" Value="0" Type="UDINT" />
+          <Parameter ID="MemEnableIfArio" Value="1" Type="UDINT" />
+          <Parameter ID="MemLen0" Value="0x20000" Type="UDINT" />
+          <Parameter ID="IOSuffix" Value="X2X.BUS" />
+        </Resource>
+      </Resource>
+    </Resource>
+  </Hardware>
+</HWD>

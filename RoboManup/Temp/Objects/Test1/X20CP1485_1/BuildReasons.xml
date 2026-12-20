@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BuildReasons>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\test1\x20cp1485_1\gaxis01i.br">
+    <BuildReason>Prerequiste "$(AS_PROJECT_PATH)\logical\gaxis01obj\gaxis01i\gaxis01i.ax" differs.
+</BuildReason>
+  </Rule>
+  <Rule ID="#cpu_tp.mak">
+    <BuildReason>Rule is forced.</BuildReason>
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\binaries\test1\x20cp1485_1\transfer.lst">
+    <BuildReason>Prerequiste "$(AS_PROJECT_PATH)\temp\objects\test1\x20cp1485_1\gaxis01i.br" differs.
+</BuildReason>
+  </Rule>
+</BuildReasons>

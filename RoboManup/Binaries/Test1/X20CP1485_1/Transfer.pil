@@ -1,0 +1,35 @@
+Connection "/IF=tcpip /LOPO=11159 /SA=1", "/RT=1000 /AM=* /SDT=5 /DA=2 /REPO=11159 /ANSL=1 /PT=11169"
+Diagnose
+DeleteMemory ROM
+Coldstart
+Download: ".\System\X20CP1485I31.BR", "ROM"
+Coldstart
+Download: ".\ashwd.br", "SYSROM"
+Download: ".\asfw.br", "SYSROM"
+Download: ".\arconfig.br", "SYSROM"
+Download: ".\sysconf.br", "SYSROM"
+Warmstart
+Download: ".\NcGlobal.br", "ROM"
+Download: ".\powerlnk.br", "ROM"
+Download: ".\Acp10par.br", "ROM"
+Download: ".\runtime.br", "ROM"
+Download: ".\astime.br", "ROM"
+Download: ".\fileio.br", "ROM"
+Download: ".\Acp10man.br", "ROM"
+Download: ".\brsystem.br", "ROM"
+Download: ".\sys_lib.br", "ROM"
+Download: ".\Acp10sdc.br", "ROM"
+Download: ".\Acp10_MC.br", "ROM"
+Download: ".\Acp10sys.br", "ROM"
+Download: ".\acp10etxen.br", "ROM"
+Download: ".\gAxis01a.br", "ROM"
+Download: ".\gAxis01i.br", "ROM"
+Download: ".\acp10cfg.br", "ROM"
+Download: ".\Acp10map.br", "ROM"
+Warmstart
+Download: ".\asieccon.br", "ROM"
+Download: ".\AsBrStr.br", "ROM"
+Download: ".\ashwac.br", "ROM"
+Download: ".\iomap.br", "ROM"
+Download: ".\udbdef.br", "ROM"
+Download: ".\ncsdcctrl.br", "ROM"

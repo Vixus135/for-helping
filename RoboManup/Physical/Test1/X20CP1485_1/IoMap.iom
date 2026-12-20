@@ -1,0 +1,12 @@
+VAR_CONFIG
+	       Cyclic#1.gAxis01_DrvIf.iLifeCnt AT %IB."80SD100XS.C04X-01a".LifeCnt;
+	       Cyclic#1.gAxis01_DrvIf.iDrvOK AT %IX."80SD100XS.C04X-01a".DrvOk01;
+	       Cyclic#1.gAxis01_DrvIf.oBoostCurrent AT %QX."80SD100XS.C04X-01a".BoostCurrent01;
+	       Cyclic#1.gAxis01_DrvIf.oStandStillCurrent AT %QX."80SD100XS.C04X-01a".StandstillCurrent01;
+	       Cyclic#1.gAxis01_DrvIf.oSetTime AT %QW."80SD100XS.C04X-01a".SetTime01;
+	       Cyclic#1.gAxis01_MotorStep0 AT %QW."80SD100XS.C04X-01a".Motor1Step0;
+	       Cyclic#1.gAxis01_DiDoIf.iLifeCntDriveEnable AT %IB."80SD100XS.C04X-01a".LifeCnt;
+	       Cyclic#1.gAxis01_DiDoIf.iLifeCntDriveReady AT %IB."80SD100XS.C04X-01a".LifeCnt;
+	       Cyclic#1.gAxis01_DiDoIf.iDriveReady AT %IX."80SD100XS.C04X-01a".DrvOk01;
+	       Cyclic#1.gAxis01_DiDoIf.oDriveEnable AT %QX."80SD100XS.C04X-01a".DriveEnable01;
+END_VAR

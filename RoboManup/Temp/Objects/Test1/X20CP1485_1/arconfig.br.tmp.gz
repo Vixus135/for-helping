@@ -1,0 +1,361 @@
+<?xml version="1.0" ?>
+<?AutomationRuntimeIOSystem Version = 1.0?>
+<IOCFG xmlns="http://www.br-automation.com/AR/IO" Version="2.0">
+  <Module ID="$root" Hardware="X20CP1485-1">
+    <Parameter ID="HardwareModuleName" Value="X20CP1485_1" />
+    <Parameter ID="ActivateDtmServer" Value="0" Type="UDINT" />
+  </Module>
+  <Module ID="$root.IO" Hardware="X20CP1485-1">
+    <Parameter ID="ActivateOpc" Value="0" />
+    <Parameter ID="OpcServerName" Value="BR.OPC.Server_AR" />
+  </Module>
+  <Module ID="IF3" Hardware="X20CP1485-1">
+    <Parameter ID="Operation" Value="EPL-V2" />
+    <Parameter ID="MtuSize" Value="300" Type="UDINT" />
+  </Module>
+  <Module ID="IF3.PLK" Hardware="EPL-V2">
+    <Parameter ID="CycleTime" Value="2000" Type="UDINT" />
+    <Parameter ID="Synchron" Value="on" />
+    <Parameter ID="MuxPrescaler" Value="8" Type="UDINT" />
+    <Parameter ID="Mode" Value="MN" />
+    <Parameter ID="NodeID" Value="240" Type="DINT" />
+    <Parameter ID="AsyncTimeout" Value="25" Type="UDINT" />
+    <Parameter ID="TransferOnlyActive" Value="off" />
+    <Parameter ID="OutputJustInTime" Value="off" />
+    <Parameter ID="EplNatSubnet" Value="192.168.101.0" />
+    <Parameter ID="ApplSwDate" Value="0" Type="UDINT" />
+    <Parameter ID="ApplSwTime" Value="0" Type="UDINT" />
+    <Parameter ID="BusCycleTrigger" Value="auto" />
+    <Parameter ID="OutputCycleTrigger" Value="auto" />
+  </Module>
+  <Module ID="IF6.X2X" Hardware="X2X">
+    <Parameter ID="CycleTime" Value="2000" Type="UDINT" />
+    <Parameter ID="Synchron" Value="on" />
+    <Parameter ID="BusLength" Value="1000" Type="UDINT" />
+    <Parameter ID="Stations" Value="64" Type="UDINT" />
+    <Parameter ID="AsyncPayload" Value="80" Type="UDINT" />
+    <Parameter ID="Asymmetric" Value="off" />
+    <Parameter ID="OutputJustInTime" Value="on" />
+    <Parameter ID="BusCycleTrigger" Value="auto" />
+    <Parameter ID="OutputCycleTrigger" Value="auto" />
+  </Module>
+  <Module ID="IF6.ST1" Hardware="X20BT9100">
+    <Parameter ID="HardwareModuleName" Value="X20BT9100" />
+  </Module>
+  <Module ID="IF6.ST1.IO" Hardware="X20BT9100">
+    <Parameter ID="FunctionModel" Value="Standard" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="StatusInfo" Value="on" />
+    <Parameter ID="PowerInfo" Value="off" />
+  </Module>
+  <Module ID="IF6.ST2" Hardware="80SD100XS.C04X-01">
+    <Parameter ID="HardwareModuleName" Value="80SD100XS.C04X-01a" />
+    <Channel ID="LifeCnt">
+      <Parameter ID="Address" Value="73" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="SINT" />
+    </Channel>
+    <Channel ID="StatusOutput14">
+      <Parameter ID="Address" Value="54" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+    <Channel ID="SetTime01">
+      <Parameter ID="Address" Value="328" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="INT" />
+    </Channel>
+    <Channel ID="Motor1Step0">
+      <Parameter ID="Address" Value="16" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="INT" />
+    </Channel>
+    <Channel ID="StatusOutput17">
+      <Parameter ID="Address" Value="318" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+    <Channel ID="DriveEnable01">
+      <Parameter ID="Address" Value="318" Type="UDINT" />
+      <Parameter ID="BitOffset" Value="0" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="BOOL" />
+    </Channel>
+    <Channel ID="BoostCurrent01">
+      <Parameter ID="Address" Value="318" Type="UDINT" />
+      <Parameter ID="BitOffset" Value="1" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="BOOL" />
+    </Channel>
+    <Channel ID="StandstillCurrent01">
+      <Parameter ID="Address" Value="318" Type="UDINT" />
+      <Parameter ID="BitOffset" Value="2" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="BOOL" />
+    </Channel>
+    <Channel ID="ClearError01">
+      <Parameter ID="Address" Value="54" Type="UDINT" />
+      <Parameter ID="BitOffset" Value="0" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="BOOL" />
+    </Channel>
+    <Channel ID="DrvOk01">
+      <Parameter ID="Address" Value="10" Type="UDINT" />
+      <Parameter ID="BitOffset" Value="8" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="BOOL" />
+    </Channel>
+    <Channel ID="OvertemperatureError01">
+      <Parameter ID="Address" Value="10" Type="UDINT" />
+      <Parameter ID="BitOffset" Value="1" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="BOOL" />
+    </Channel>
+    <Channel ID="CurrentError01">
+      <Parameter ID="Address" Value="10" Type="UDINT" />
+      <Parameter ID="BitOffset" Value="2" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="BOOL" />
+    </Channel>
+    <Channel ID="OvercurrentError01">
+      <Parameter ID="Address" Value="10" Type="UDINT" />
+      <Parameter ID="BitOffset" Value="3" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="BOOL" />
+    </Channel>
+    <Channel ID="TriggerTime01">
+      <Parameter ID="Address" Value="312" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="INT" />
+    </Channel>
+    <Channel ID="TriggerCnt01">
+      <Parameter ID="Address" Value="326" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="SINT" />
+    </Channel>
+    <Channel ID="DigitalInput01">
+      <Parameter ID="Address" Value="72" Type="UDINT" />
+      <Parameter ID="BitOffset" Value="4" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="BOOL" />
+    </Channel>
+    <Channel ID="DigitalInput02">
+      <Parameter ID="Address" Value="72" Type="UDINT" />
+      <Parameter ID="BitOffset" Value="5" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="BOOL" />
+    </Channel>
+    <Channel ID="DigitalOutput01">
+      <Parameter ID="Address" Value="54" Type="UDINT" />
+      <Parameter ID="BitOffset" Value="7" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="BOOL" />
+    </Channel>
+    <Channel ID="Error">
+      <Parameter ID="Address" Value="10" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="UINT" />
+    </Channel>
+    <Channel ID="ModulePowerSupplyError">
+      <Parameter ID="Address" Value="10" Type="UDINT" />
+      <Parameter ID="BitOffset" Value="13" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="BOOL" />
+    </Channel>
+    <Channel ID="UZKStatus">
+      <Parameter ID="Address" Value="10" Type="UDINT" />
+      <Parameter ID="BitOffset" Value="15" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="BOOL" />
+    </Channel>
+    <Channel ID="Enable">
+      <Parameter ID="Address" Value="10" Type="UDINT" />
+      <Parameter ID="BitOffset" Value="14" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="BOOL" />
+    </Channel>
+    <Channel ID="StatusOutput15">
+      <Parameter ID="Address" Value="154" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+    <Channel ID="PosVal03">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="130" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="INT" />
+    </Channel>
+    <Channel ID="LatchVal03">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="134" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="INT" />
+    </Channel>
+    <Channel ID="Motoridentification01">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="12" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="UINT" />
+    </Channel>
+    <Channel ID="ConfigOutput02">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="46" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="UINT" />
+    </Channel>
+    <Channel ID="ConfigOutput03">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="33" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+    <Channel ID="ConfigOutput04">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="34" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+    <Channel ID="ConfigOutput05">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="35" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+    <Channel ID="Temperature">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="80" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="SINT" />
+    </Channel>
+    <Channel ID="MotorIdentTrigger">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="81" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+    <Channel ID="ConfigOutput09">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="84" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="UINT" />
+    </Channel>
+    <Channel ID="CoolerTemperature">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="88" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="SINT" />
+    </Channel>
+    <Channel ID="UZKVoltage">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="90" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="UINT" />
+    </Channel>
+    <Channel ID="StepperLatchConfig">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="76" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+    <Channel ID="TriggerConfig">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="78" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+    <Channel ID="ConfigOutput11">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="155" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+    <Channel ID="ABRInputs">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="156" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="UINT" />
+    </Channel>
+    <Channel ID="ConfigOutput13">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="158" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+    <Channel ID="StepperLatchSource01">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="77" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+    <Channel ID="ABRLatchSource01">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="159" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+    <Channel ID="TempEnc01">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="160" Type="UDINT" />
+      <Parameter ID="Direction" Value="IN" />
+      <Parameter ID="Type" Value="SINT" />
+    </Channel>
+    <Channel ID="TempEncLimit01">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="162" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="SINT" />
+    </Channel>
+    <Channel ID="ConfigOutput14">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="320" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+    <Channel ID="ConfigOutput16">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="322" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+    <Channel ID="ConfigOutput17">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="323" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+    <Channel ID="DelayedCurrentSwitchOff01">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="332" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+    <Channel ID="BrakeConfig01">
+      <Parameter ID="Ext" Value="/NOTCYCLIC" />
+      <Parameter ID="Address" Value="334" Type="UDINT" />
+      <Parameter ID="Direction" Value="OUT" />
+      <Parameter ID="Type" Value="USINT" />
+    </Channel>
+  </Module>
+  <Module ID="IF6.ST2.IO" Hardware="80SD100XS.C04X-01">
+    <Parameter ID="FunctionModel" Value="MotionConfiguration" />
+    <Parameter ID="FunctionModelNumber" Value="0" Type="USINT" />
+    <Parameter ID="Supervision" Value="on" />
+    <Parameter ID="BrakeConfig01" Value="DO" />
+    <Parameter ID="SDCInformation" Value="on" />
+    <Parameter ID="SDCSetTimeEnable" Value="on" />
+    <Parameter ID="DelayedCurrentSwitchOff01" Value="1" Type="USINT" />
+    <Parameter ID="Threshold01" Value="65535" Type="UINT" />
+    <Parameter ID="MotorSettlingTime01" Value="10" Type="USINT" />
+    <Parameter ID="HoldingCurrent01" Value="3" Type="USINT" />
+    <Parameter ID="RatedCurrent01" Value="15" Type="USINT" />
+    <Parameter ID="MaximumCurrent01" Value="30" Type="USINT" />
+    <Parameter ID="ReferencingEdge01" Value="rising" />
+    <Parameter ID="ReferencingSource01" Value="ABR1_R" />
+    <Parameter ID="TriggerEdge01" Value="rising" />
+    <Parameter ID="SensorlessMode" Value="on" />
+    <Parameter ID="PCTRL_S_ACT_PARID_r1" Value="PCTRL_S_SET" />
+    <Parameter ID="RealAxesCount" Value="1" Type="USINT" />
+    <Parameter ID="SdcEnabled" Value="on" />
+  </Module>
+</IOCFG>  

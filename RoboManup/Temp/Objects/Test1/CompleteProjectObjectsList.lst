@@ -1,0 +1,414 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version="4.5.2.102"?>
+<Objects>
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Package.pkg"
+    LogicalPath=""
+    Type="Package.ParentUnknown"
+    LastWriteTime="132779180662799709" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Global.typ"
+    LogicalPath="Global.typ"
+    Type="File"
+    LastWriteTime="132779176917639511"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Global.var"
+    LogicalPath="Global.var"
+    Type="File"
+    LastWriteTime="132779180674499525"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\Package.pkg"
+    LogicalPath="Libraries"
+    Type="Package"
+    LastWriteTime="132779180659697975" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\operator\binary.lby"
+    LogicalPath="Libraries.operator"
+    Type="Library"
+    LastWriteTime="132779176922409126" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\operator\operator.fun"
+    LogicalPath="Libraries.operator.operator.fun"
+    Type="File"
+    LastWriteTime="132779176922369064"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\operator\operator.typ"
+    LogicalPath="Libraries.operator.operator.typ"
+    Type="File"
+    LastWriteTime="132779176922389036"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\operator\operator.var"
+    LogicalPath="Libraries.operator.operator.var"
+    Type="File"
+    LastWriteTime="132779176922409126"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\runtime\binary.lby"
+    LogicalPath="Libraries.runtime"
+    Type="Library"
+    LastWriteTime="132779176924964435" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\runtime\runtime.fun"
+    LogicalPath="Libraries.runtime.runtime.fun"
+    Type="File"
+    LastWriteTime="132779176924924729"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\runtime\runtime.typ"
+    LogicalPath="Libraries.runtime.runtime.typ"
+    Type="File"
+    LastWriteTime="132779176924944496"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\runtime\runtime.var"
+    LogicalPath="Libraries.runtime.runtime.var"
+    Type="File"
+    LastWriteTime="132779176924964435"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\astime\binary.lby"
+    LogicalPath="Libraries.astime"
+    Type="Library"
+    LastWriteTime="132779176927507782" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\astime\astime.fun"
+    LogicalPath="Libraries.astime.astime.fun"
+    Type="File"
+    LastWriteTime="132779176927477815"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\astime\astime.typ"
+    LogicalPath="Libraries.astime.astime.typ"
+    Type="File"
+    LastWriteTime="132779176927487764"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\astime\astime.var"
+    LogicalPath="Libraries.astime.astime.var"
+    Type="File"
+    LastWriteTime="132779176927507782"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\AsIecCon\binary.lby"
+    LogicalPath="Libraries.AsIecCon"
+    Type="Library"
+    LastWriteTime="132779176930000971" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\AsIecCon\AsIecCon.fun"
+    LogicalPath="Libraries.AsIecCon.AsIecCon.fun"
+    Type="File"
+    LastWriteTime="132779176929971413"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\AsIecCon\AsIecCon.typ"
+    LogicalPath="Libraries.AsIecCon.AsIecCon.typ"
+    Type="File"
+    LastWriteTime="132779176929981354"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\AsIecCon\AsIecCon.var"
+    LogicalPath="Libraries.AsIecCon.AsIecCon.var"
+    Type="File"
+    LastWriteTime="132779176930000971"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\Acp10man\Binary.lby"
+    LogicalPath="Libraries.Acp10man"
+    Type="Library"
+    LastWriteTime="132779180557398548" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\Acp10man\Acp10man.typ"
+    LogicalPath="Libraries.Acp10man.Acp10man.typ"
+    Type="File"
+    LastWriteTime="132779180557388893"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\Acp10par\Binary.lby"
+    LogicalPath="Libraries.Acp10par"
+    Type="Library"
+    LastWriteTime="132779180557607989" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\Acp10par\Acp10par.var"
+    LogicalPath="Libraries.Acp10par.Acp10par.var"
+    Type="File"
+    LastWriteTime="132779180557598018"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\NcGlobal\Binary.lby"
+    LogicalPath="Libraries.NcGlobal"
+    Type="Library"
+    LastWriteTime="132779180557827402" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\NcGlobal\NcGlobal.fun"
+    LogicalPath="Libraries.NcGlobal.NcGlobal.fun"
+    Type="File"
+    LastWriteTime="132779180557797981"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\NcGlobal\NcGlobal.typ"
+    LogicalPath="Libraries.NcGlobal.NcGlobal.typ"
+    Type="File"
+    LastWriteTime="132779180557807786"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\NcGlobal\NcGlobal.var"
+    LogicalPath="Libraries.NcGlobal.NcGlobal.var"
+    Type="File"
+    LastWriteTime="132779180557817763"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\Acp10sdc\binary.lby"
+    LogicalPath="Libraries.Acp10sdc"
+    Type="Library"
+    LastWriteTime="132779180638642539" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\Acp10sdc\acp10sdc.var"
+    LogicalPath="Libraries.Acp10sdc.acp10sdc.var"
+    Type="File"
+    LastWriteTime="132779180638632221"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\Acp10sdc\acp10sdc.typ"
+    LogicalPath="Libraries.Acp10sdc.acp10sdc.typ"
+    Type="File"
+    LastWriteTime="132779180638642539"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\Acp10_MC\binary.lby"
+    LogicalPath="Libraries.Acp10_MC"
+    Type="Library"
+    LastWriteTime="132779180645972588" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\Acp10_MC\acp10_mc.fun"
+    LogicalPath="Libraries.Acp10_MC.acp10_mc.fun"
+    Type="File"
+    LastWriteTime="132779180645942678"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\Acp10_MC\acp10_mc.typ"
+    LogicalPath="Libraries.Acp10_MC.acp10_mc.typ"
+    Type="File"
+    LastWriteTime="132779180645952877"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\Acp10_MC\acp10_mc.var"
+    LogicalPath="Libraries.Acp10_MC.acp10_mc.var"
+    Type="File"
+    LastWriteTime="132779180645962893"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\brsystem\binary.lby"
+    LogicalPath="Libraries.brsystem"
+    Type="Library"
+    LastWriteTime="132779180646152786" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\brsystem\brsystem.fun"
+    LogicalPath="Libraries.brsystem.brsystem.fun"
+    Type="File"
+    LastWriteTime="132779180646114120"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\brsystem\brsystem.typ"
+    LogicalPath="Libraries.brsystem.brsystem.typ"
+    Type="File"
+    LastWriteTime="132779180646132169"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\brsystem\brsystem.var"
+    LogicalPath="Libraries.brsystem.brsystem.var"
+    Type="File"
+    LastWriteTime="132779180646142544"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\sys_lib\binary.lby"
+    LogicalPath="Libraries.sys_lib"
+    Type="Library"
+    LastWriteTime="132779180646461983" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\sys_lib\sys_lib.fun"
+    LogicalPath="Libraries.sys_lib.sys_lib.fun"
+    Type="File"
+    LastWriteTime="132779180646412125"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\sys_lib\sys_lib.typ"
+    LogicalPath="Libraries.sys_lib.sys_lib.typ"
+    Type="File"
+    LastWriteTime="132779180646433473"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\sys_lib\sys_lib.var"
+    LogicalPath="Libraries.sys_lib.sys_lib.var"
+    Type="File"
+    LastWriteTime="132779180646452202"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\AsBrStr\binary.lby"
+    LogicalPath="Libraries.AsBrStr"
+    Type="Library"
+    LastWriteTime="132779180659597935" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\AsBrStr\AsBrStr.fun"
+    LogicalPath="Libraries.AsBrStr.AsBrStr.fun"
+    Type="File"
+    LastWriteTime="132779180659558042"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\AsBrStr\AsBrStr.typ"
+    LogicalPath="Libraries.AsBrStr.AsBrStr.typ"
+    Type="File"
+    LastWriteTime="132779180659577975"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\Libraries\AsBrStr\AsBrStr.var"
+    LogicalPath="Libraries.AsBrStr.AsBrStr.var"
+    Type="File"
+    LastWriteTime="132779180659588185"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\ncsdcctrl\IEC.prg"
+    LogicalPath="ncsdcctrl"
+    Type="Program"
+    LastWriteTime="132779180541369985" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\ncsdcctrl\ncsdcctrlCyclic.st"
+    LogicalPath="ncsdcctrl.ncsdcctrlCyclic.st"
+    Type="File"
+    LastWriteTime="132779180547948903"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\ncsdcctrl\ncsdcctrlInit.st"
+    LogicalPath="ncsdcctrl.ncsdcctrlInit.st"
+    Type="File"
+    LastWriteTime="132779180547918973"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\ncsdcctrl\ncsdcctrl.typ"
+    LogicalPath="ncsdcctrl.ncsdcctrl.typ"
+    Type="File"
+    LastWriteTime="132779180547879117"
+    Private="true" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\ncsdcctrl\ncsdcctrl.var"
+    LogicalPath="ncsdcctrl.ncsdcctrl.var"
+    Type="File"
+    LastWriteTime="132779180674908431"
+    Private="true" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\acp10etxen\Ett.dob"
+    LogicalPath="acp10etxen"
+    Type="DataObject"
+    LastWriteTime="132779180631471592" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\acp10etxen\acp10etxen.ett"
+    LogicalPath="acp10etxen.acp10etxen.ett"
+    Type="File"
+    LastWriteTime="132779180632079740"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\gAxis01obj\Package.pkg"
+    LogicalPath="gAxis01obj"
+    Type="Package"
+    LastWriteTime="132779180664814477" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\gAxis01obj\gAxis01a\Apt.dob"
+    LogicalPath="gAxis01obj.gAxis01a"
+    Type="DataObject"
+    LastWriteTime="132779180662998836" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\gAxis01obj\gAxis01a\gAxis01a.apt"
+    LogicalPath="gAxis01obj.gAxis01a.gAxis01a.apt"
+    Type="File"
+    LastWriteTime="132779180663148425"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\gAxis01obj\gAxis01i\Ax.dob"
+    LogicalPath="gAxis01obj.gAxis01i"
+    Type="DataObject"
+    LastWriteTime="132779180663577291" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Logical\gAxis01obj\gAxis01i\gAxis01i.ax"
+    LogicalPath="gAxis01obj.gAxis01i.gAxis01i.ax"
+    Type="File"
+    LastWriteTime="132779185480611231"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Physical\Test1\Config.pkg"
+    LogicalPath="Test1"
+    Type="Configuration.ParentUnknown"
+    LastWriteTime="132779178007554387" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Physical\Test1\Hardware.hw"
+    LogicalPath="Test1.Hardware.hw"
+    Type="File"
+    LastWriteTime="132779182029930428"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Physical\Test1\Hardware.hwl"
+    LogicalPath="Test1.Hardware.hwl"
+    Type="File"
+    LastWriteTime="132779180772723100"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Physical\Test1\X20CP1485_1\Cpu.pkg"
+    LogicalPath="Test1.X20CP1485_1"
+    Type="Cpu"
+    LastWriteTime="132779180548547047" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Physical\Test1\X20CP1485_1\Cpu.sw"
+    LogicalPath="Test1.X20CP1485_1.Cpu.sw"
+    Type="File"
+    LastWriteTime="132779180664963579"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Physical\Test1\X20CP1485_1\Cpu.per"
+    LogicalPath="Test1.X20CP1485_1.Cpu.per"
+    Type="File"
+    LastWriteTime="132779176930938471"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Physical\Test1\X20CP1485_1\IoMap.iom"
+    LogicalPath="Test1.X20CP1485_1.IoMap.iom"
+    Type="File"
+    LastWriteTime="132779180547998763"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Physical\Test1\X20CP1485_1\PvMap.vvm"
+    LogicalPath="Test1.X20CP1485_1.PvMap.vvm"
+    Type="File"
+    LastWriteTime="132779176930958417"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Physical\Test1\X20CP1485_1\Motion\Package.pkg"
+    LogicalPath="Test1.X20CP1485_1.Motion"
+    Type="Package"
+    LastWriteTime="132779180560121593" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Physical\Test1\X20CP1485_1\Motion\Acp10map.ncm"
+    LogicalPath="Test1.X20CP1485_1.Motion.Acp10map.ncm"
+    Type="File"
+    LastWriteTime="132779180629167439"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Physical\Test1\X20CP1485_1\Motion\Acp10cfg.ncc"
+    LogicalPath="Test1.X20CP1485_1.Motion.Acp10cfg.ncc"
+    Type="File"
+    LastWriteTime="132779180631262079"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Physical\Test1\X20CP1485_1\Motion\Acp10sys.br"
+    LogicalPath="Test1.X20CP1485_1.Motion.Acp10sys.br"
+    Type="File"
+    LastWriteTime="132779180560680095"
+    Private="false" />
+  <Object
+    Path="C:\Users\1\Documents\RoboManup\RoboManup\Physical\Test1\Hardware.jpg"
+    LogicalPath="Test1.Hardware.jpg"
+    Type="File"
+    LastWriteTime="132779185505873658"
+    Private="false" />
+</Objects>
