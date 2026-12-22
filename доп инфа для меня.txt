@@ -1,0 +1,4 @@
+cd .\for-helping\
+git add .
+git commit -m 'hhh'
+git push -u origin automation-studio
