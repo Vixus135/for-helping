@@ -1,0 +1,17 @@
+$(AS_CPU_PATH)/communicat/main.c.o:
+$(AS_PROJECT_PATH)/logical/communication/main.c
+$(AS_GNU_INST_PATH)/i386-elf/include/bur/plctypes.h
+$(AS_GNU_INST_PATH)/i386-elf/include/bur/plc.h
+$(AS_TEMP_PATH)/includes/communication/asdefault.h
+$(AS_TEMP_PATH)/includes/asdefault.h
+$(AS_TEMP_PATH)/includes/operator.h
+$(AS_TEMP_PATH)/includes/runtime.h
+$(AS_TEMP_PATH)/includes/asstring.h
+$(AS_TEMP_PATH)/includes/astime.h
+$(AS_TEMP_PATH)/includes/asudp.h
+$(AS_TEMP_PATH)/includes/asieccon.h
+$(AS_TEMP_PATH)/includes/comaulib.h
+$(AS_TEMP_PATH)/includes/globaltyp.h
+$(AS_TEMP_PATH)/includes/globalvar.h
+$(AS_TEMP_PATH)/includes/communication/typestyp.h
+$(AS_TEMP_PATH)/includes/communication/variablesvar.h

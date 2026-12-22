@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RuleSetOptions>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\iomap.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config_rebels\x20cp1382_rt\iomap.iom" LastWriteTime="2026-12-21 19:28:36" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config_rebels\x20cp1382_rt\pvmap.vvm" LastWriteTime="2026-12-21 15:19:14" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\channelconfiguration.xml" LastWriteTime="2026-12-22 10:44:44" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config_rebels\hardware.hw" LastWriteTime="2026-12-21 15:48:14" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config_rebels\x20cp1382_rt\cpu.sw" LastWriteTime="2026-12-22 10:44:36" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config_rebelS\X20CP1382_RT\IoMap.iom&quot; &quot;$(AS_PROJECT_PATH)\Physical\Config_rebelS\X20CP1382_RT\PvMap.vvm&quot; -m &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\ConfigInfo.cfi&quot; -g &quot;$(AS_PROJECT_PATH)\Temp\Objects\Declarations.lst&quot; -x &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\ChannelConfiguration.xml&quot; -v V1.00.0 -f &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT&quot; -iomap -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\iomap.br&quot; -T SG4 -B D4.52 -P &quot;$(AS_PROJECT_PATH)&quot; -s &quot;Config_rebelS.X20CP1382_RT&quot;" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\ashwac.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config_rebels\hardware.hw" LastWriteTime="2026-12-21 15:48:14" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config_rebelS\Hardware.hw&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\ashwac.br&quot; -L &quot;AsIecCon: V*, asstring: V*, astime: V*, AsUDP: V*, ComauLib: V*, operator: V*, runtime: V*&quot; -c &quot;Config_rebelS&quot; -Z &quot;UnitSystem: n.d, TextSystem: n.d, ProgrammingSystem: n.d, Connectivity: n.d, AAS: n.d&quot; -M IA32 -B D4.52 -P &quot;$(AS_PROJECT_PATH)&quot; -s &quot;Config_rebelS&quot; -T SG4 " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\sysconf.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config_rebels\hardware.hw" LastWriteTime="2026-12-21 15:48:14" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config_rebelS\Hardware.hw&quot;  -c &quot;Config_rebelS&quot; -sysconf -S &quot;X20CP1382_RT&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\sysconf.br&quot; -T SG4 -B D4.52 -P &quot;$(AS_PROJECT_PATH)&quot; -s &quot;Config_rebelS&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\asfw.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config_rebels\hardware.hw" LastWriteTime="2026-12-21 15:48:14" />
+    <Prerequisite ID="c:\brautomation\as45\upgrades\modified.txt" LastWriteTime="2018-12-17 12:20:22" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config_rebelS\Hardware.hw&quot;  -v V1.00.0 -S &quot;X20CP1382_RT&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\asfw.br&quot; -T SG4 -B D4.52 -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;Config_rebelS&quot; -zip -s &quot;Config_rebelS&quot; -firmware " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\ashwd.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config_rebels\hardware.hw" LastWriteTime="2026-12-21 15:48:14" />
+    <Prerequisite ID="c:\brautomation\as45\upgrades\modified.txt" LastWriteTime="2018-12-17 12:20:22" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config_rebelS\Hardware.hw&quot;  -v V1.00.0 -S &quot;X20CP1382_RT&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\ashwd.br&quot; -T SG4 -B D4.52 -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;Config_rebelS&quot; -zip -s &quot;Config_rebelS&quot; -hwd " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\arconfig.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config_rebels\x20cp1382_rt\iomap.iom" LastWriteTime="2026-12-21 19:28:36" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config_rebels\hardware.hw" LastWriteTime="2026-12-21 15:48:14" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config_rebelS\X20CP1382_RT\IoMap.iom&quot; &quot;$(AS_PROJECT_PATH)\Physical\Config_rebelS\Hardware.hw&quot;  -arconfig -C &quot;/RT=1000 /AM=*&quot; -D &quot;/IF=COM1 /BD=57600 /PA=2 /IT=20 /RS=0&quot; -c &quot;Config_rebelS&quot; -v V1.00.0 -S &quot;X20CP1382_RT&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\arconfig.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\ChannelConfiguration.xml&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\HardwareConfiguration.xml&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\ReActionTechnologyConfiguration.xml&quot; -T SG4 -B D4.52 -P &quot;$(AS_PROJECT_PATH)&quot; -s &quot;Config_rebelS&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\udbdef.br">
+    <Prerequisite ID="c:\brautomation\as45\as\technologypackages\unitsystem\n.d\transfer\modules\sg4\udbdef.br" LastWriteTime="2018-11-12 17:25:24" />
+    <CommandLine Parameter="/c copy /B /Y &quot;C:\BrAutomation\AS45\AS\TechnologyPackages\UnitSystem\n.d\Transfer\Modules\SG4\udbdef.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\udbdef.br&quot; &gt; nul" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\tcdata\tcdata.imx">
+    <Prerequisite ID="c:\brautomation\as45\as\technologypackages\textsystem\n.d\objectcatalog\elements\textconfig\template\tc.textconfig" LastWriteTime="2018-11-12 17:25:24" />
+    <CommandLine Parameter=" -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\TCData\TCData.imx&quot; -c &quot;C:\BrAutomation\AS45\AS\TechnologyPackages\TextSystem\n.d\ObjectCatalog\Elements\TextConfig\Template\TC.textconfig&quot; -I &quot;C:\BrAutomation\AS\System\D0452&quot; &quot;C:\BrAutomation\AS45\AS\TechnologyPackages\UnitSystem\n.d&quot; -P &quot;$(AS_PROJECT_PATH)&quot;" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\tcdata\tcdata.s18d">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\tcdata\tcdata.imx" LastWriteTime="2026-12-22 10:44:42" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\TCData\TCData.imx&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\TCData\TCData.s18d&quot;" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\tcdata.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\tcdata\tcdata.s18d" LastWriteTime="2026-12-22 10:44:44" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\TCData\TCData.s18d&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\TCData.br&quot; -t TextModule" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\role.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config_rebels\x20cp1382_rt\accessandsecurity\userrolesystem\role.role" LastWriteTime="2026-12-21 15:19:14" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config_rebelS\X20CP1382_RT\AccessAndSecurity\UserRoleSystem\Role.role&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Role.br&quot; -zip -B D4.52 -z n.d -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;Config_rebelS&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\user.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config_rebels\x20cp1382_rt\accessandsecurity\userrolesystem\user.user" LastWriteTime="2026-12-21 15:19:14" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config_rebelS\X20CP1382_RT\AccessAndSecurity\UserRoleSystem\User.user&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\User.br&quot; -zip -B D4.52 -z n.d -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;Config_rebelS&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\sensor_rea.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\sensor_rea\sensor_rea.ox" LastWriteTime="2026-12-22 10:44:40" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config_rebels\x20cp1382_rt\cpu.per" LastWriteTime="2026-12-21 15:19:14" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Sensor_rea\Sensor_rea.ox&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Sensor_rea.br&quot; -v V1.00.0 -f &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\NT.ofs&quot; -offsetLT &quot;$(AS_PROJECT_PATH)\Binaries\Config_rebelS\X20CP1382_RT\LT.ofs&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -extConstants -r Cyclic4 -p 2 -s &quot;Sensor_reading&quot; -L &quot;AsIecCon: V*, asstring: V*, astime: V*, AsUDP: V*, ComauLib: V*, operator: V*, runtime: V*&quot; -P &quot;$(AS_PROJECT_PATH)&quot; " />
+    <AdditionalBuildTrigger Key="VolatileMemory" Value="65535" />
+    <AdditionalBuildTrigger Key="PermanentAnalogMemory" Value="0" />
+    <AdditionalBuildTrigger Key="PermanentDigitalMemory" Value="0" />
+    <AdditionalBuildTrigger Key="RemanentMemory" Value="0" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\sensor_rea\sensor_rea.ox">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\sensor_rea\a.out" LastWriteTime="2026-12-22 10:44:40" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Sensor_rea\a.out&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Sensor_rea\Sensor_rea.ox&quot; -T SG4 -r Cyclic4 -G V4.1.2  -B D4.52 " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\sensor_rea\a.out">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\sensor_rea\main.c.o" LastWriteTime="2026-12-22 10:44:40" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\sensor_rea\_bur_pvdef.c.o" LastWriteTime="2026-12-22 10:44:40" />
+    <CommandLine Parameter=" -link &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Sensor_rea\Main.c.o&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Sensor_rea\_bur_pvdef.c.o&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Sensor_rea\a.out&quot; -G V4.1.2  -T SG4 -M IA32 &quot;-Wl,$(AS_PROJECT_PATH)\Temp\Archives\Config_rebelS\X20CP1382_RT\libComauLib.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libAsIecCon.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libAsUDP.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libastime.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libasstring.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libruntime.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\liboperator.a&quot; -specs=I386specs_brelf" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\sensor_rea\main.c.o">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\sensor_reading\main.c" LastWriteTime="2026-12-21 15:19:10" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Logical\Sensor_reading\Main.c&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Sensor_rea\Main.c.o&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -s &quot;Sensor_reading&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -specs=I386specs_brelf -I &quot;$(AS_PROJECT_PATH)\Logical\Sensor_reading&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes\Sensor_reading&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes&quot; -trigraphs -fno-asm -D _DEFAULT_INCLUDES -D _SG4 -fPIC -O0 -g -Wall -include &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Libraries.h&quot; -x c -P &quot;$(AS_PROJECT_PATH)&quot;" />
+    <AdditionalBuildTrigger Key="IecDeclarationsInAnsiC" Value="False" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\sensor_rea\_bur_pvdef.c.o">
+    <Prerequisite ID="c:\brautomation\as45\as\gnuinst\v4.1.2\i386-elf\include\bur\_bur_pvdef.c" LastWriteTime="2018-11-12 17:25:24" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\sensor_rea\main.c.o" LastWriteTime="2026-12-22 10:44:40" />
+    <CommandLine Parameter="&quot;C:\BrAutomation\AS45\AS\GnuInst\V4.1.2\i386-elf\include\bur\_bur_pvdef.c&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Sensor_rea\_bur_pvdef.c.o&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -s &quot;Sensor_reading&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -specs=I386specs_brelf -I &quot;$(AS_PROJECT_PATH)\Logical\Sensor_reading&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes\Sensor_reading&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes&quot; -trigraphs -fno-asm -D _DEFAULT_INCLUDES -D _SG4 -fPIC -O0 -g -Wall -include &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Libraries.h&quot; -x c -P &quot;$(AS_PROJECT_PATH)&quot;" />
+    <AdditionalBuildTrigger Key="IecDeclarationsInAnsiC" Value="False" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\communicat.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\communicat\communicat.ox" LastWriteTime="2026-12-22 10:44:40" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config_rebels\x20cp1382_rt\cpu.per" LastWriteTime="2026-12-21 15:19:14" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Communicat\Communicat.ox&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Communicat.br&quot; -v V1.00.0 -f &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\NT.ofs&quot; -offsetLT &quot;$(AS_PROJECT_PATH)\Binaries\Config_rebelS\X20CP1382_RT\LT.ofs&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -extConstants -r Cyclic4 -p 3 -s &quot;Communication&quot; -L &quot;AsIecCon: V*, asstring: V*, astime: V*, AsUDP: V*, ComauLib: V*, operator: V*, runtime: V*&quot; -P &quot;$(AS_PROJECT_PATH)&quot; " />
+    <AdditionalBuildTrigger Key="VolatileMemory" Value="65535" />
+    <AdditionalBuildTrigger Key="PermanentAnalogMemory" Value="0" />
+    <AdditionalBuildTrigger Key="PermanentDigitalMemory" Value="0" />
+    <AdditionalBuildTrigger Key="RemanentMemory" Value="0" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\communicat\communicat.ox">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\communicat\a.out" LastWriteTime="2026-12-22 10:44:40" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Communicat\a.out&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Communicat\Communicat.ox&quot; -T SG4 -r Cyclic4 -G V4.1.2  -B D4.52 " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\communicat\a.out">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\communicat\main.c.o" LastWriteTime="2026-12-22 10:44:40" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\communicat\_bur_pvdef.c.o" LastWriteTime="2026-12-22 10:44:40" />
+    <CommandLine Parameter=" -link &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Communicat\Main.c.o&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Communicat\_bur_pvdef.c.o&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Communicat\a.out&quot; -G V4.1.2  -T SG4 -M IA32 &quot;-Wl,$(AS_PROJECT_PATH)\Temp\Archives\Config_rebelS\X20CP1382_RT\libComauLib.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libAsIecCon.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libAsUDP.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libastime.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libasstring.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libruntime.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\liboperator.a&quot; -specs=I386specs_brelf" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\communicat\main.c.o">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\communication\main.c" LastWriteTime="2026-12-21 15:19:10" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Logical\Communication\Main.c&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Communicat\Main.c.o&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -s &quot;Communication&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -specs=I386specs_brelf -I &quot;$(AS_PROJECT_PATH)\Logical\Communication&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes\Communication&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes&quot; -trigraphs -fno-asm -D _DEFAULT_INCLUDES -D _SG4 -fPIC -O0 -g -Wall -include &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Libraries.h&quot; -x c -P &quot;$(AS_PROJECT_PATH)&quot;" />
+    <AdditionalBuildTrigger Key="IecDeclarationsInAnsiC" Value="False" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\communicat\_bur_pvdef.c.o">
+    <Prerequisite ID="c:\brautomation\as45\as\gnuinst\v4.1.2\i386-elf\include\bur\_bur_pvdef.c" LastWriteTime="2018-11-12 17:25:24" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\communicat\main.c.o" LastWriteTime="2026-12-22 10:44:40" />
+    <CommandLine Parameter="&quot;C:\BrAutomation\AS45\AS\GnuInst\V4.1.2\i386-elf\include\bur\_bur_pvdef.c&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Communicat\_bur_pvdef.c.o&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -s &quot;Communication&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -specs=I386specs_brelf -I &quot;$(AS_PROJECT_PATH)\Logical\Communication&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes\Communication&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes&quot; -trigraphs -fno-asm -D _DEFAULT_INCLUDES -D _SG4 -fPIC -O0 -g -Wall -include &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Libraries.h&quot; -x c -P &quot;$(AS_PROJECT_PATH)&quot;" />
+    <AdditionalBuildTrigger Key="IecDeclarationsInAnsiC" Value="False" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\asudp.br">
+    <Prerequisite ID="c:\brautomation\as\system\d0452\sg4\ia32\asudp.br" LastWriteTime="2018-12-06 02:00:48" />
+    <CommandLine Parameter="/c copy /B /Y &quot;C:\BrAutomation\AS\System\D0452\SG4\IA32\AsUDP.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\AsUDP.br&quot; &gt; nul" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\runtime.br">
+    <Prerequisite ID="c:\brautomation\as\system\d0452\sg4\ia32\runtime.br" LastWriteTime="2018-12-06 02:00:52" />
+    <CommandLine Parameter="/c copy /B /Y &quot;C:\BrAutomation\AS\System\D0452\SG4\IA32\runtime.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\runtime.br&quot; &gt; nul" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\comaulib.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\comaulib\comaulib.ox" LastWriteTime="2026-12-22 10:44:40" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\libraries\comaulib\ansic.lby" LastWriteTime="2026-12-21 15:19:10" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\ComauLib\ComauLib.ox&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\ComauLib.br&quot; -v V1.00.0 -f &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\NT.ofs&quot; -offsetLT &quot;$(AS_PROJECT_PATH)\Binaries\Config_rebelS\X20CP1382_RT\LT.ofs&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -extConstants -r Library -s &quot;Libraries.ComauLib&quot; -L &quot;AsIecCon: V*, asstring: V*, astime: V*, AsUDP: V*, ComauLib: V*, operator: V*, runtime: V*&quot; -P &quot;$(AS_PROJECT_PATH)&quot; " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\comaulib\comaulib.ox">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\comaulib\a.out" LastWriteTime="2026-12-22 10:44:40" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\ComauLib\a.out&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\ComauLib\ComauLib.ox&quot; -T SG4 -r Library -G V4.1.2  -B D4.52 " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\comaulib\a.out">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\comaulib\fbcomaurobot.c.o" LastWriteTime="2026-12-22 10:44:40" />
+    <CommandLine Parameter=" -link &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\ComauLib\FBComauRobot.c.o&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\ComauLib\a.out&quot; &quot;-Wl,--version-script=$(AS_PROJECT_PATH)\Temp\Archives\Config_rebelS\X20CP1382_RT\libComauLib.expmap&quot; -G V4.1.2  -T SG4 -M IA32 &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libAsIecCon.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libAsUDP.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libastime.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libasstring.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\libruntime.a&quot; &quot;-Wl,C:\BrAutomation\AS\System\D0452\SG4\IA32\liboperator.a&quot; -specs=I386specs_brelf" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\comaulib\fbcomaurobot.c.o">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\logical\libraries\comaulib\fbcomaurobot.c" LastWriteTime="2026-12-21 15:19:10" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Logical\Libraries\ComauLib\FBComauRobot.c&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\ComauLib\FBComauRobot.c.o&quot; -T SG4 -M IA32 -B D4.52 -G V4.1.2  -s &quot;Libraries.ComauLib&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -specs=I386specs_brelf -r Library -I &quot;$(AS_PROJECT_PATH)\Logical\Libraries\ComauLib&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes\Libraries\ComauLib&quot; &quot;$(AS_PROJECT_PATH)\Temp\Includes&quot; -trigraphs -fno-asm -D _DEFAULT_INCLUDES -D _SG4 -fPIC -O0 -g -Wall -include &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\Libraries.h&quot; -D _COMAULIB_EXPORT -x c -P &quot;$(AS_PROJECT_PATH)&quot;" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\asstring.br">
+    <Prerequisite ID="c:\brautomation\as\system\d0452\sg4\ia32\asstring.br" LastWriteTime="2018-12-06 02:00:48" />
+    <CommandLine Parameter="/c copy /B /Y &quot;C:\BrAutomation\AS\System\D0452\SG4\IA32\asstring.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\asstring.br&quot; &gt; nul" />
+  </Rule>
+  <Rule ID="#cpu_tp.mak">
+    <CommandLine Parameter=" -r -f &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config_rebelS\X20CP1382_RT\#cpu_tp.mak&quot; -k" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\binaries\config_rebels\x20cp1382_rt\transfer.lst">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\iomap.br" LastWriteTime="2026-12-22 10:44:44" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\ashwac.br" LastWriteTime="2026-12-22 10:44:44" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\sysconf.br" LastWriteTime="2026-12-22 10:44:44" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\asfw.br" LastWriteTime="2026-12-22 10:44:44" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\ashwd.br" LastWriteTime="2026-12-22 10:44:44" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\arconfig.br" LastWriteTime="2026-12-22 10:44:44" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\udbdef.br" LastWriteTime="2018-11-12 17:25:24" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\tcdata.br" LastWriteTime="2026-12-22 10:44:44" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\role.br" LastWriteTime="2026-12-22 10:44:44" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\user.br" LastWriteTime="2026-12-22 10:44:44" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\sensor_rea.br" LastWriteTime="2026-12-22 10:44:40" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\communicat.br" LastWriteTime="2026-12-22 10:44:40" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\asudp.br" LastWriteTime="2018-12-06 02:00:48" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\runtime.br" LastWriteTime="2018-12-06 02:00:52" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\comaulib.br" LastWriteTime="2026-12-22 10:44:40" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config_rebels\x20cp1382_rt\asstring.br" LastWriteTime="2018-12-06 02:00:48" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config_rebels\x20cp1382_rt\cpu.sw" LastWriteTime="2026-12-22 10:44:36" />
+    <CommandLine Parameter=" &quot;$(AS_PROJECT_PATH)\rebelS1.apj&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -o &quot;$(AS_PROJECT_PATH)\Binaries&quot; -c &quot;Config_rebelS&quot; -i &quot;C:\BrAutomation\AS45&quot; -S &quot;X20CP1382_RT&quot; -all -A &quot;X20CP1382&quot; -pil -swFiles &quot;$(AS_PROJECT_PATH)\Physical\Config_rebelS\X20CP1382_RT\Cpu.sw&quot; -Z &quot;UnitSystem: n.d, TextSystem: n.d, ProgrammingSystem: n.d, Connectivity: n.d, AAS: n.d&quot; -C &quot;/RT=1000 /AM=*&quot; -D &quot;/IF=COM1 /BD=57600 /PA=2 /IT=20 /RS=0&quot; -M IA32 -T SG4" />
+  </Rule>
+</RuleSetOptions>

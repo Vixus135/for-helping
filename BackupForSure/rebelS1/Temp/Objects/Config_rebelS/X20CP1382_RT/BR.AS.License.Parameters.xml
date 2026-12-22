@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Parameters>
+  <Connection>
+    <DeviceParameters>/IF=COM1 /BD=57600 /PA=2 /IT=20 /RS=0</DeviceParameters>
+    <ConnectionParameters>/RT=1000 /AM=*</ConnectionParameters>
+  </Connection>
+  <AsProject>
+    <ApjFullFileName>C:\BrAutomation5\projects\Backup\rebelS1\rebelS1.apj</ApjFullFileName>
+    <ProjectName>rebelS1</ProjectName>
+    <ActiveConfigurationName>Config_rebelS</ActiveConfigurationName>
+    <LicenseDataFolder>C:\BrAutomation5\projects\Backup\rebelS1\Temp\Objects\Config_rebelS\X20CP1382_RT</LicenseDataFolder>
+  </AsProject>
+  <General>
+    <DeleteParameterFile>false</DeleteParameterFile>
+  </General>
+</Parameters>

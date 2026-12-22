@@ -1,0 +1,420 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version="4.5.2.102"?>
+<Objects>
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Package.pkg"
+    LogicalPath=""
+    Type="Package.ParentUnknown"
+    LastWriteTime="134423990371822144" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Global.typ"
+    LogicalPath="Global.typ"
+    Type="File"
+    LastWriteTime="134423291503345473"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Global.var"
+    LogicalPath="Global.var"
+    Type="File"
+    LastWriteTime="134423440807716713"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\Package.pkg"
+    LogicalPath="Libraries"
+    Type="Package"
+    LastWriteTime="134423291504502907" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\operator\binary.lby"
+    LogicalPath="Libraries.operator"
+    Type="Library"
+    LastWriteTime="134423291510118367" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\operator\operator.fun"
+    LogicalPath="Libraries.operator.operator.fun"
+    Type="File"
+    LastWriteTime="134423291510188038"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\operator\operator.typ"
+    LogicalPath="Libraries.operator.operator.typ"
+    Type="File"
+    LastWriteTime="134423291510338233"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\operator\operator.var"
+    LogicalPath="Libraries.operator.operator.var"
+    Type="File"
+    LastWriteTime="134423291510438351"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\runtime\binary.lby"
+    LogicalPath="Libraries.runtime"
+    Type="Library"
+    LastWriteTime="134423291511197492" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\runtime\runtime.fun"
+    LogicalPath="Libraries.runtime.runtime.fun"
+    Type="File"
+    LastWriteTime="134423291511359168"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\runtime\runtime.typ"
+    LogicalPath="Libraries.runtime.runtime.typ"
+    Type="File"
+    LastWriteTime="134423291511504650"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\runtime\runtime.var"
+    LogicalPath="Libraries.runtime.runtime.var"
+    Type="File"
+    LastWriteTime="134423291511699448"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\astime\binary.lby"
+    LogicalPath="Libraries.astime"
+    Type="Library"
+    LastWriteTime="134423291507475008" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\astime\astime.fun"
+    LogicalPath="Libraries.astime.astime.fun"
+    Type="File"
+    LastWriteTime="134423291507004684"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\astime\astime.typ"
+    LogicalPath="Libraries.astime.astime.typ"
+    Type="File"
+    LastWriteTime="134423291507167697"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\astime\astime.var"
+    LogicalPath="Libraries.astime.astime.var"
+    Type="File"
+    LastWriteTime="134423291507355309"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\AsIecCon\binary.lby"
+    LogicalPath="Libraries.AsIecCon"
+    Type="Library"
+    LastWriteTime="134423291505102406" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\AsIecCon\AsIecCon.fun"
+    LogicalPath="Libraries.AsIecCon.AsIecCon.fun"
+    Type="File"
+    LastWriteTime="134423291504769188"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\AsIecCon\AsIecCon.typ"
+    LogicalPath="Libraries.AsIecCon.AsIecCon.typ"
+    Type="File"
+    LastWriteTime="134423291504903902"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\AsIecCon\AsIecCon.var"
+    LogicalPath="Libraries.AsIecCon.AsIecCon.var"
+    Type="File"
+    LastWriteTime="134423291505027015"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\AsUDP\binary.lby"
+    LogicalPath="Libraries.AsUDP"
+    Type="Library"
+    LastWriteTime="134423291508469237" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\AsUDP\AsUDP.fun"
+    LogicalPath="Libraries.AsUDP.AsUDP.fun"
+    Type="File"
+    LastWriteTime="134423291508083261"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\AsUDP\AsUDP.typ"
+    LogicalPath="Libraries.AsUDP.AsUDP.typ"
+    Type="File"
+    LastWriteTime="134423291508223545"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\AsUDP\AsUDP.var"
+    LogicalPath="Libraries.AsUDP.AsUDP.var"
+    Type="File"
+    LastWriteTime="134423291508369191"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\ComauLib\ANSIC.lby"
+    LogicalPath="Libraries.ComauLib"
+    Type="Library"
+    LastWriteTime="134423291509213696" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\ComauLib\Types.typ"
+    LogicalPath="Libraries.ComauLib.Types.typ"
+    Type="File"
+    LastWriteTime="134423291509923925"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\ComauLib\Constants.var"
+    LogicalPath="Libraries.ComauLib.Constants.var"
+    Type="File"
+    LastWriteTime="134423291509706598"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\ComauLib\ComauLib.fun"
+    LogicalPath="Libraries.ComauLib.ComauLib.fun"
+    Type="File"
+    LastWriteTime="134423291509358592"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\ComauLib\FBComauRobot.c"
+    LogicalPath="Libraries.ComauLib.FBComauRobot.c"
+    Type="File"
+    LastWriteTime="134423291509828944"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\asstring\binary.lby"
+    LogicalPath="Libraries.asstring"
+    Type="Library"
+    LastWriteTime="134423291506263819" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\asstring\asstring.fun"
+    LogicalPath="Libraries.asstring.asstring.fun"
+    Type="File"
+    LastWriteTime="134423291505507921"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\asstring\asstring.typ"
+    LogicalPath="Libraries.asstring.asstring.typ"
+    Type="File"
+    LastWriteTime="134423291505796461"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Libraries\asstring\asstring.var"
+    LogicalPath="Libraries.asstring.asstring.var"
+    Type="File"
+    LastWriteTime="134423291506062679"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Sensor_reading\ANSIC.prg"
+    LogicalPath="Sensor_reading"
+    Type="Program"
+    LastWriteTime="134423291512250492" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Sensor_reading\Main.c"
+    LogicalPath="Sensor_reading.Main.c"
+    Type="File"
+    LastWriteTime="134423291512329807"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Sensor_reading\Types.typ"
+    LogicalPath="Sensor_reading.Types.typ"
+    Type="File"
+    LastWriteTime="134423291512427455"
+    Private="true" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Sensor_reading\Variables.var"
+    LogicalPath="Sensor_reading.Variables.var"
+    Type="File"
+    LastWriteTime="134423291512637095"
+    Private="true" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Communication\ANSIC.prg"
+    LogicalPath="Communication"
+    Type="Program"
+    LastWriteTime="134423291503911313" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Communication\Main.c"
+    LogicalPath="Communication.Main.c"
+    Type="File"
+    LastWriteTime="134423291504033853"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Communication\Types.typ"
+    LogicalPath="Communication.Types.typ"
+    Type="File"
+    LastWriteTime="134423291504190628"
+    Private="true" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Communication\Variables.var"
+    LogicalPath="Communication.Variables.var"
+    Type="File"
+    LastWriteTime="134423291504375536"
+    Private="true" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\Config.pkg"
+    LogicalPath="Config_rebelS"
+    Type="Configuration.ParentUnknown"
+    LastWriteTime="134423291547001648" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\Hardware.hw"
+    LogicalPath="Config_rebelS.Hardware.hw"
+    Type="File"
+    LastWriteTime="134423308946214594"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\Hardware.hwl"
+    LogicalPath="Config_rebelS.Hardware.hwl"
+    Type="File"
+    LastWriteTime="134423291547434646"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\Cpu.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT"
+    Type="Cpu"
+    LastWriteTime="134423291548142158" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\Cpu.sw"
+    LogicalPath="Config_rebelS.X20CP1382_RT.Cpu.sw"
+    Type="File"
+    LastWriteTime="134423990769537443"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\Cpu.per"
+    LogicalPath="Config_rebelS.X20CP1382_RT.Cpu.per"
+    Type="File"
+    LastWriteTime="134423291547951766"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\IoMap.iom"
+    LogicalPath="Config_rebelS.X20CP1382_RT.IoMap.iom"
+    Type="File"
+    LastWriteTime="134423441161834913"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\PvMap.vvm"
+    LogicalPath="Config_rebelS.X20CP1382_RT.PvMap.vvm"
+    Type="File"
+    LastWriteTime="134423291548508789"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\Connectivity\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.Connectivity"
+    Type="Package"
+    LastWriteTime="134423291551703789" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\Connectivity\OpcUA\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.Connectivity.OpcUA"
+    Type="Package"
+    LastWriteTime="134423291552017994" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\TextSystem\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.TextSystem"
+    Type="Package"
+    LastWriteTime="134423291553973509" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\UnitSystem\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.UnitSystem"
+    Type="Package"
+    LastWriteTime="134423291554172907" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\AccessAndSecurity\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.AccessAndSecurity"
+    Type="Package"
+    LastWriteTime="134423291548808678" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\AccessAndSecurity\UserRoleSystem\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.AccessAndSecurity.UserRoleSystem"
+    Type="Package"
+    LastWriteTime="134423291551108015" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\AccessAndSecurity\UserRoleSystem\Role.role"
+    LogicalPath="Config_rebelS.X20CP1382_RT.AccessAndSecurity.UserRoleSystem.Role.role"
+    Type="File"
+    LastWriteTime="134423291551248421"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\AccessAndSecurity\UserRoleSystem\User.user"
+    LogicalPath="Config_rebelS.X20CP1382_RT.AccessAndSecurity.UserRoleSystem.User.user"
+    Type="File"
+    LastWriteTime="134423291551393594"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\AccessAndSecurity\CertificateStore\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.AccessAndSecurity.CertificateStore"
+    Type="Package"
+    LastWriteTime="134423291549033969" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\AccessAndSecurity\CertificateStore\OwnCertificates\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.AccessAndSecurity.CertificateStore.OwnCertificates"
+    Type="Package"
+    LastWriteTime="134423291549603385" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\AccessAndSecurity\CertificateStore\OwnCertificates\Certificates\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.AccessAndSecurity.CertificateStore.OwnCertificates.Certificates"
+    Type="Package"
+    LastWriteTime="134423291549917423" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\AccessAndSecurity\CertificateStore\OwnCertificates\PrivateKeys\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.AccessAndSecurity.CertificateStore.OwnCertificates.PrivateKeys"
+    Type="Package"
+    LastWriteTime="134423291550203494" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\AccessAndSecurity\CertificateStore\ThirdPartyCertificates\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.AccessAndSecurity.CertificateStore.ThirdPartyCertificates"
+    Type="Package"
+    LastWriteTime="134423291550447547" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\AccessAndSecurity\CertificateStore\ThirdPartyCertificates\SoftwareCertificates\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.AccessAndSecurity.CertificateStore.ThirdPartyCertificates.SoftwareCertificates"
+    Type="Package"
+    LastWriteTime="134423291550615675" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\AccessAndSecurity\CertificateStore\CertificateRevocationLists\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.AccessAndSecurity.CertificateStore.CertificateRevocationLists"
+    Type="Package"
+    LastWriteTime="134423291549209803" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\AccessAndSecurity\CertificateStore\CertificateSigningRequests\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.AccessAndSecurity.CertificateStore.CertificateSigningRequests"
+    Type="Package"
+    LastWriteTime="134423291549451834" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\AccessAndSecurity\TransportLayerSecurity\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.AccessAndSecurity.TransportLayerSecurity"
+    Type="Package"
+    LastWriteTime="134423291550951335" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\mappControl\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.mappControl"
+    Type="Package"
+    LastWriteTime="134423291553058938" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\mappMotion\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.mappMotion"
+    Type="Package"
+    LastWriteTime="134423291553327709" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\mappServices\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.mappServices"
+    Type="Package"
+    LastWriteTime="134423291553613489" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\mappView\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.mappView"
+    Type="Package"
+    LastWriteTime="134423291553819893" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\mappCockpit\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.mappCockpit"
+    Type="Package"
+    LastWriteTime="134423291552848838" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\ExternalHardware\Package.pkg"
+    LogicalPath="Config_rebelS.X20CP1382_RT.ExternalHardware"
+    Type="Package"
+    LastWriteTime="134423291552537436" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\ExternalHardware\81YBU6LR.ext"
+    LogicalPath="Config_rebelS.X20CP1382_RT.ExternalHardware.81YBU6LR.ext"
+    Type="File"
+    LastWriteTime="134423291552242001"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\X20CP1382_RT\ExternalHardware\ExternalHardwareDevices.xml"
+    LogicalPath="Config_rebelS.X20CP1382_RT.ExternalHardware.ExternalHardwareDevices.xml"
+    Type="File"
+    LastWriteTime="134423291552417480"
+    Private="false" />
+  <Object
+    Path="C:\BrAutomation5\projects\Backup\rebelS1\Physical\Config_rebelS\Hardware.jpg"
+    LogicalPath="Config_rebelS.Hardware.jpg"
+    Type="File"
+    LastWriteTime="134423291547646287"
+    Private="false" />
+</Objects>

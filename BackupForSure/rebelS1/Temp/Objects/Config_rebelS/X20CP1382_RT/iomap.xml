@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?AutomationRuntimeIOSystem Version="1.0"?>
+<IO xmlns="http://www.br-automation.com/AR/IO">
+<Links>
+<LN ID="%ID.SerialNumber" Type="UDINT">
+<Prod Device="$root" DPName="SerialNumber" Kind="io"/>
+</LN>
+<LN ID="%IW.ModuleID" Type="UINT">
+<Prod Device="$root" DPName="ModuleID" Kind="io"/>
+</LN>
+<LN ID="%IW.HardwareVariant" Type="UINT">
+<Prod Device="$root" DPName="HardwareVariant" Kind="io"/>
+</LN>
+<LN ID="%IW.FirmwareVersion" Type="UINT">
+<Prod Device="$root" DPName="FirmwareVersion" Kind="io"/>
+</LN>
+<LN ID="%IW.TemperatureCPU" Type="UINT">
+<Prod Device="$root" DPName="TemperatureCPU" Kind="io"/>
+</LN>
+<LN ID="%IW.TemperatureENV" Type="UINT">
+<Prod Device="$root" DPName="TemperatureENV" Kind="io"/>
+</LN>
+<LN ID="%ID.SystemTime" Type="DINT">
+<Prod Device="$root" DPName="SystemTime" Kind="io"/>
+</LN>
+<LN ID="%QX.RTEnable" Type="BOOL">
+<Cons Device="$root" DPName="RTEnable" Kind="io"/>
+</LN>
+<LN ID="%IX.RTEngineRun" Type="BOOL">
+<Prod Device="$root" DPName="RTEngineRun" Kind="io"/>
+</LN>
+<LN ID="%IX.RTCycleTimeOverrun" Type="BOOL">
+<Prod Device="$root" DPName="RTCycleTimeOverrun" Kind="io"/>
+</LN>
+<LN ID="%IX.RTFileInvalid" Type="BOOL">
+<Prod Device="$root" DPName="RTFileInvalid" Kind="io"/>
+</LN>
+<LN ID="%IX.RTFunctionInvalid" Type="BOOL">
+<Prod Device="$root" DPName="RTFunctionInvalid" Kind="io"/>
+</LN>
+<LN ID="%IX.RTInstanceInvalid" Type="BOOL">
+<Prod Device="$root" DPName="RTInstanceInvalid" Kind="io"/>
+</LN>
+<LN ID="%IX.RTFileNotLoaded" Type="BOOL">
+<Prod Device="$root" DPName="RTFileNotLoaded" Kind="io"/>
+</LN>
+<LN ID="%IW.RTCycleCounter" Type="UINT">
+<Prod Device="$root" DPName="RTCycleCounter" Kind="io"/>
+</LN>
+<LN ID="%IW.RTCycleTime" Type="UINT">
+<Prod Device="$root" DPName="RTCycleTime" Kind="io"/>
+</LN>
+<LN ID="%IX.IF3.LinkOk" Type="BOOL">
+<Prod Device="$root" DPName="IF3.LinkOk" Kind="io"/>
+</LN>
+<LN ID="%ID.IF3.OutputDMAMargin" Type="DINT">
+<Prod Device="$root" DPName="IF3.OutputDMAMargin" Kind="io"/>
+</LN>
+<LN ID="%IB.IF3.NodeNumber" Type="USINT">
+<Prod Device="$root" DPName="IF3.NodeNumber" Kind="io"/>
+</LN>
+<LN ID="%IX.IF3.CycleOk" Type="BOOL">
+<Prod Device="$root" DPName="IF3.CycleOk" Kind="io"/>
+</LN>
+<LN ID="%IX.IF3.SyncOk" Type="BOOL">
+<Prod Device="$root" DPName="IF3.SyncOk" Kind="io"/>
+</LN>
+<LN ID="%ID.IF3.TimeSeconds" Type="UDINT">
+<Prod Device="$root" DPName="IF3.TimeSeconds" Kind="io"/>
+</LN>
+<LN ID="%ID.IF3.TimeNanoseconds" Type="UDINT">
+<Prod Device="$root" DPName="IF3.TimeNanoseconds" Kind="io"/>
+</LN>
+<LN ID="%ID.IF3.NettimeSoC" Type="DINT">
+<Prod Device="$root" DPName="IF3.NettimeSoC" Kind="io"/>
+</LN>
+<LN ID="%ID.IF3.NettimeOffset" Type="DINT">
+<Prod Device="$root" DPName="IF3.NettimeOffset" Kind="io"/>
+</LN>
+<LN ID="%ID.IF3.CycleCount" Type="UDINT">
+<Prod Device="$root" DPName="IF3.CycleCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF3.FailedCycleCount" Type="UDINT">
+<Prod Device="$root" DPName="IF3.FailedCycleCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF3.CycleTimeViolationCount" Type="UDINT">
+<Prod Device="$root" DPName="IF3.CycleTimeViolationCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF3.CycleIdleTime" Type="UDINT">
+<Prod Device="$root" DPName="IF3.CycleIdleTime" Kind="io"/>
+</LN>
+<LN ID="%ID.IF3.CycleCongestionCount" Type="UDINT">
+<Prod Device="$root" DPName="IF3.CycleCongestionCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.CycleCount" Type="DINT">
+<Prod Device="$root" DPName="IF6.CycleCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.BreakCount" Type="DINT">
+<Prod Device="$root" DPName="IF6.BreakCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.Nettime" Type="DINT">
+<Prod Device="$root" DPName="IF6.Nettime" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.SyncErrorCount" Type="DINT">
+<Prod Device="$root" DPName="IF6.SyncErrorCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.SyncSramErrorCount" Type="DINT">
+<Prod Device="$root" DPName="IF6.SyncSramErrorCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.SyncBusyErrorCount" Type="DINT">
+<Prod Device="$root" DPName="IF6.SyncBusyErrorCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.SyncNoRxErrorCount" Type="DINT">
+<Prod Device="$root" DPName="IF6.SyncNoRxErrorCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.SyncFormatErrorCount" Type="DINT">
+<Prod Device="$root" DPName="IF6.SyncFormatErrorCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.SyncPendingErrorCount" Type="DINT">
+<Prod Device="$root" DPName="IF6.SyncPendingErrorCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.AsyncErrorCount" Type="DINT">
+<Prod Device="$root" DPName="IF6.AsyncErrorCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.AsyncSramErrorCount" Type="DINT">
+<Prod Device="$root" DPName="IF6.AsyncSramErrorCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.AsyncBusyErrorCount" Type="DINT">
+<Prod Device="$root" DPName="IF6.AsyncBusyErrorCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.AsyncNoRxErrorCount" Type="DINT">
+<Prod Device="$root" DPName="IF6.AsyncNoRxErrorCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.AsyncFormatErrorCount" Type="DINT">
+<Prod Device="$root" DPName="IF6.AsyncFormatErrorCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.AsyncPendingErrorCount" Type="DINT">
+<Prod Device="$root" DPName="IF6.AsyncPendingErrorCount" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.DMALateOutputErrorCount" Type="DINT">
+<Prod Device="$root" DPName="IF6.DMALateOutputErrorCount" Kind="io"/>
+</LN>
+<LN ID="%IB.IF6.NrOfStationsMax" Type="USINT">
+<Prod Device="$root" DPName="IF6.NrOfStationsMax" Kind="io"/>
+</LN>
+<LN ID="%IB.IF6.NrOfStationsConfigured" Type="USINT">
+<Prod Device="$root" DPName="IF6.NrOfStationsConfigured" Kind="io"/>
+</LN>
+<LN ID="%IB.IF6.StationAtBusEnd" Type="USINT">
+<Prod Device="$root" DPName="IF6.StationAtBusEnd" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.StationAtBusEndChangeTime" Type="DATE_AND_TIME">
+<Prod Device="$root" DPName="IF6.StationAtBusEndChangeTime" Kind="io"/>
+</LN>
+<LN ID="%IB.IF6.StationPastOutFrameError" Type="USINT">
+<Prod Device="$root" DPName="IF6.StationPastOutFrameError" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.StationPastOutFrameErrorChangeTime" Type="DATE_AND_TIME">
+<Prod Device="$root" DPName="IF6.StationPastOutFrameErrorChangeTime" Kind="io"/>
+</LN>
+<LN ID="%IB.IF6.StationPastInFrameError" Type="USINT">
+<Prod Device="$root" DPName="IF6.StationPastInFrameError" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.StationPastInFrameErrorChangeTime" Type="DATE_AND_TIME">
+<Prod Device="$root" DPName="IF6.StationPastInFrameErrorChangeTime" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.SyncInFrameSize" Type="DINT">
+<Prod Device="$root" DPName="IF6.SyncInFrameSize" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.SyncOutFrameSize" Type="DINT">
+<Prod Device="$root" DPName="IF6.SyncOutFrameSize" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.AsyncFrameSize" Type="DINT">
+<Prod Device="$root" DPName="IF6.AsyncFrameSize" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.AsyncFrameSpareSize" Type="DINT">
+<Prod Device="$root" DPName="IF6.AsyncFrameSpareSize" Kind="io"/>
+</LN>
+<LN ID="%ID.IF6.BusLengthConfigured" Type="DINT">
+<Prod Device="$root" DPName="IF6.BusLengthConfigured" Kind="io"/>
+</LN>
+<LN ID="%IX.IF3.ST146.ModuleOk" Type="BOOL">
+<Prod Device="IF3.ST146" DPName="ModuleOk" Kind="io"/>
+</LN>
+<LN ID="%IB.IF3.ST146.DO1_I2014In" Type="USINT">
+<Prod Device="IF3.ST146" DPName="DO1_I2014In" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.DO1_l2014ln" Kind="pv"/>
+</LN>
+<LN ID="%ID.IF3.ST146.OutRealX_I2015In" Type="DINT">
+<Prod Device="IF3.ST146" DPName="OutRealX_I2015In" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.OutRealX_l2015ln" Kind="pv"/>
+</LN>
+<LN ID="%ID.IF3.ST146.OutRealY_I2016In" Type="DINT">
+<Prod Device="IF3.ST146" DPName="OutRealY_I2016In" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.OutRealY_l2016ln" Kind="pv"/>
+</LN>
+<LN ID="%ID.IF3.ST146.OutRealZ_I2017In" Type="DINT">
+<Prod Device="IF3.ST146" DPName="OutRealZ_I2017In" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.OutRealZ_l2017ln" Kind="pv"/>
+</LN>
+<LN ID="%ID.IF3.ST146.OutRealA_I2018In" Type="DINT">
+<Prod Device="IF3.ST146" DPName="OutRealA_I2018In" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.OutRealA_l2018ln" Kind="pv"/>
+</LN>
+<LN ID="%ID.IF3.ST146.OutRealE_I2019In" Type="DINT">
+<Prod Device="IF3.ST146" DPName="OutRealE_I2019In" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.OutRealE_l2019ln" Kind="pv"/>
+</LN>
+<LN ID="%ID.IF3.ST146.OutRealR_I201AIn" Type="DINT">
+<Prod Device="IF3.ST146" DPName="OutRealR_I201AIn" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.OutRealR_l201Aln" Kind="pv"/>
+</LN>
+<LN ID="%ID.IF3.ST146.OutJoint1Real_I201BIn" Type="DINT">
+<Prod Device="IF3.ST146" DPName="OutJoint1Real_I201BIn" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::comau_j1_raw" Kind="pv"/>
+</LN>
+<LN ID="%ID.IF3.ST146.OutJoint2Real_I201CIn" Type="DINT">
+<Prod Device="IF3.ST146" DPName="OutJoint2Real_I201CIn" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::comau_j2_raw" Kind="pv"/>
+</LN>
+<LN ID="%ID.IF3.ST146.OutJoint3Real_I201DIn" Type="DINT">
+<Prod Device="IF3.ST146" DPName="OutJoint3Real_I201DIn" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::comau_j3_raw" Kind="pv"/>
+</LN>
+<LN ID="%ID.IF3.ST146.OutJoint4Real_I201EIn" Type="DINT">
+<Prod Device="IF3.ST146" DPName="OutJoint4Real_I201EIn" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::comau_j4_raw" Kind="pv"/>
+</LN>
+<LN ID="%ID.IF3.ST146.OutJoint5Real_I201FIn" Type="DINT">
+<Prod Device="IF3.ST146" DPName="OutJoint5Real_I201FIn" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.OutJoint5Real_l201Fln" Kind="pv"/>
+</LN>
+<LN ID="%ID.IF3.ST146.OutJoint6Real_I2020In" Type="DINT">
+<Prod Device="IF3.ST146" DPName="OutJoint6Real_I2020In" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.OutJoint6Real_l2020ln" Kind="pv"/>
+</LN>
+<LN ID="%ID.IF3.ST146.OutSmth_I2021In" Type="DINT">
+<Prod Device="IF3.ST146" DPName="OutSmth_I2021In" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.OutSmth_l2021ln" Kind="pv"/>
+</LN>
+<LN ID="%ID.IF3.ST146.OutDint1_I2022In" Type="DINT">
+<Prod Device="IF3.ST146" DPName="OutDint1_I2022In" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.OutDint1_l2022ln" Kind="pv"/>
+</LN>
+<LN ID="%ID.IF3.ST146.OutDint2_I2023In" Type="DINT">
+<Prod Device="IF3.ST146" DPName="OutDint2_I2023In" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.OutDint2_l2023ln" Kind="pv"/>
+</LN>
+<LN ID="%IB.IF3.ST146.OutFlag1_I2024In" Type="USINT">
+<Prod Device="IF3.ST146" DPName="OutFlag1_I2024In" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.OutFlag1_l2024In" Kind="pv"/>
+</LN>
+<LN ID="%IB.IF3.ST146.OutFlag2_I2025In" Type="USINT">
+<Prod Device="IF3.ST146" DPName="OutFlag2_I2025In" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.OutFlag2_l2025In" Kind="pv"/>
+</LN>
+<LN ID="%IB.IF3.ST146.DO2_I2026In" Type="USINT">
+<Prod Device="IF3.ST146" DPName="DO2_I2026In" Kind="io"/>
+<Cons Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.DO2_l2026ln" Kind="pv"/>
+</LN>
+<LN ID="%QB.IF3.ST146.DI1_I2001Out" Type="USINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.DI1_I2001Out" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="DI1_I2001Out" Kind="io"/>
+</LN>
+<LN ID="%QD.IF3.ST146.InMotionTypeINT_I2002Out" Type="DINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.InMotionTypeINT_l2002Out" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="InMotionTypeINT_I2002Out" Kind="io"/>
+</LN>
+<LN ID="%QD.IF3.ST146.InDintPaleteID_I2003Out" Type="DINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.InDintPaleteID_l2003Out" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="InDintPaleteID_I2003Out" Kind="io"/>
+</LN>
+<LN ID="%QD.IF3.ST146.InDintX_I2004Out" Type="DINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.InDintX_l2004Out" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="InDintX_I2004Out" Kind="io"/>
+</LN>
+<LN ID="%QD.IF3.ST146.InDintY_I2005Out" Type="DINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.InDintY_l2005Out" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="InDintY_I2005Out" Kind="io"/>
+</LN>
+<LN ID="%QD.IF3.ST146.InDintZ_I2006Out" Type="DINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.InDintZ_l2006Out" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="InDintZ_I2006Out" Kind="io"/>
+</LN>
+<LN ID="%QD.IF3.ST146.InDintA_I2007Out" Type="DINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.InDintA_l2007Out" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="InDintA_I2007Out" Kind="io"/>
+</LN>
+<LN ID="%QD.IF3.ST146.InDintE_I2008Out" Type="DINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.InDintE_l2008Out" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="InDintE_I2008Out" Kind="io"/>
+</LN>
+<LN ID="%QD.IF3.ST146.InDintR_I2009Out" Type="DINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.InDintR_l2009Out" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="InDintR_I2009Out" Kind="io"/>
+</LN>
+<LN ID="%QD.IF3.ST146.InDintJoint1_I200AOut" Type="DINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.InDintJoint1_l200AOut" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="InDintJoint1_I200AOut" Kind="io"/>
+</LN>
+<LN ID="%QD.IF3.ST146.InDintJoint2_I200BOut" Type="DINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.InDintJoint2_l200BOut" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="InDintJoint2_I200BOut" Kind="io"/>
+</LN>
+<LN ID="%QD.IF3.ST146.InDintJoint3_I200COut" Type="DINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.InDintJoint3_l200COut" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="InDintJoint3_I200COut" Kind="io"/>
+</LN>
+<LN ID="%QD.IF3.ST146.InDintJoint4_I200DOut" Type="DINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.InDintJoint4_l200DOut" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="InDintJoint4_I200DOut" Kind="io"/>
+</LN>
+<LN ID="%QD.IF3.ST146.InDintJoint5_I200EOut" Type="DINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.InDintJoint5_l200EOut" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="InDintJoint5_I200EOut" Kind="io"/>
+</LN>
+<LN ID="%QD.IF3.ST146.InDintJoint6_I200FOut" Type="DINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.InDintJoint6_l200FOut" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="InDintJoint6_I200FOut" Kind="io"/>
+</LN>
+<LN ID="%QD.IF3.ST146.InDintSmth_I2010Out" Type="DINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.InDintSmth_l2010Out" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="InDintSmth_I2010Out" Kind="io"/>
+</LN>
+<LN ID="%QB.IF3.ST146.InFlag1_I2011Out" Type="USINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.InFlag1_l2011Out" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="InFlag1_I2011Out" Kind="io"/>
+</LN>
+<LN ID="%QB.IF3.ST146.InFlag2_I2012Out" Type="USINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.InFlag2_l2012Out" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="InFlag2_I2012Out" Kind="io"/>
+</LN>
+<LN ID="%QB.IF3.ST146.DI2_I2013Out" Type="USINT">
+<Prod Device="TC#1-CPYDEV" DPName="::Robot.EPLInterface.DI2_I2013Out" Kind="pv"/>
+<Cons Device="IF3.ST146" DPName="DI2_I2013Out" Kind="io"/>
+</LN>
+<LN ID="%IX.X1.DigitalInput01" Type="BOOL">
+<Prod Device="X1" DPName="DigitalInput01" Kind="io"/>
+<Cons Device="TC#4-CPYDEV" DPName="::ODGA44A5_status" Kind="pv"/>
+</LN>
+<LN ID="%IX.X1.DigitalInput02" Type="BOOL">
+<Prod Device="X1" DPName="DigitalInput02" Kind="io"/>
+</LN>
+<LN ID="%IX.X1.DigitalInput03" Type="BOOL">
+<Prod Device="X1" DPName="DigitalInput03" Kind="io"/>
+</LN>
+<LN ID="%IX.X1.DigitalInput04" Type="BOOL">
+<Prod Device="X1" DPName="DigitalInput04" Kind="io"/>
+<Cons Device="TC#4-CPYDEV" DPName="::XT118B1PCL2_status" Kind="pv"/>
+</LN>
+<LN ID="%IW.X1.AnalogInput01" Type="INT">
+<Prod Device="X1" DPName="AnalogInput01" Kind="io"/>
+<Cons Device="TC#4-CPYDEV" DPName="::XUK8TAE2MM12_value" Kind="pv"/>
+</LN>
+<LN ID="%IW.X1.AnalogInput02" Type="INT">
+<Prod Device="X1" DPName="AnalogInput02" Kind="io"/>
+<Cons Device="TC#4-CPYDEV" DPName="::XX930A2A2M12_value" Kind="pv"/>
+</LN>
+<LN ID="%IB.X1.StatusInput01" Type="USINT">
+<Prod Device="X1" DPName="StatusInput01" Kind="io"/>
+</LN>
+<LN ID="%IX.X2.DigitalInput01" Type="BOOL">
+<Prod Device="X2" DPName="DigitalInput01" Kind="io"/>
+</LN>
+<LN ID="%IX.X2.DigitalInput02" Type="BOOL">
+<Prod Device="X2" DPName="DigitalInput02" Kind="io"/>
+</LN>
+<LN ID="%IX.X2.DigitalInput03" Type="BOOL">
+<Prod Device="X2" DPName="DigitalInput03" Kind="io"/>
+</LN>
+<LN ID="%IX.X2.DigitalInput04" Type="BOOL">
+<Prod Device="X2" DPName="DigitalInput04" Kind="io"/>
+</LN>
+<LN ID="%IX.X2.DigitalInput05" Type="BOOL">
+<Prod Device="X2" DPName="DigitalInput05" Kind="io"/>
+<Cons Device="TC#4-CPYDEV" DPName="::XS7D1A1PAL2_status" Kind="pv"/>
+</LN>
+<LN ID="%IX.X2.DigitalInput06" Type="BOOL">
+<Prod Device="X2" DPName="DigitalInput06" Kind="io"/>
+</LN>
+<LN ID="%IX.X2.DigitalInput07" Type="BOOL">
+<Prod Device="X2" DPName="DigitalInput07" Kind="io"/>
+</LN>
+<LN ID="%IX.X2.DigitalInput08" Type="BOOL">
+<Prod Device="X2" DPName="DigitalInput08" Kind="io"/>
+</LN>
+<LN ID="%IX.X2.DigitalInput09" Type="BOOL">
+<Prod Device="X2" DPName="DigitalInput09" Kind="io"/>
+</LN>
+<LN ID="%IX.X2.DigitalInput10" Type="BOOL">
+<Prod Device="X2" DPName="DigitalInput10" Kind="io"/>
+</LN>
+<LN ID="%IX.X2.DigitalInput11" Type="BOOL">
+<Prod Device="X2" DPName="DigitalInput11" Kind="io"/>
+<Cons Device="TC#4-CPYDEV" DPName="::XUB9BPANL2_status" Kind="pv"/>
+</LN>
+<LN ID="%IX.X2.DigitalInput12" Type="BOOL">
+<Prod Device="X2" DPName="DigitalInput12" Kind="io"/>
+</LN>
+<LN ID="%IX.X2.DigitalInput13" Type="BOOL">
+<Prod Device="X2" DPName="DigitalInput13" Kind="io"/>
+<Cons Device="TC#4-CPYDEV" DPName="::XUAH0203S_status" Kind="pv"/>
+</LN>
+<LN ID="%IX.X2.DigitalInput14" Type="BOOL">
+<Prod Device="X2" DPName="DigitalInput14" Kind="io"/>
+</LN>
+<LN ID="%QX.X3.DigitalOutput01" Type="BOOL">
+<Cons Device="X3" DPName="DigitalOutput01" Kind="io"/>
+</LN>
+<LN ID="%QX.X3.DigitalOutput02" Type="BOOL">
+<Cons Device="X3" DPName="DigitalOutput02" Kind="io"/>
+</LN>
+<LN ID="%QX.X3.DigitalOutput03" Type="BOOL">
+<Cons Device="X3" DPName="DigitalOutput03" Kind="io"/>
+</LN>
+<LN ID="%QX.X3.DigitalOutput04" Type="BOOL">
+<Cons Device="X3" DPName="DigitalOutput04" Kind="io"/>
+</LN>
+<LN ID="%QX.X3.DigitalOutput05" Type="BOOL">
+<Cons Device="X3" DPName="DigitalOutput05" Kind="io"/>
+</LN>
+<LN ID="%QX.X3.DigitalOutput06" Type="BOOL">
+<Cons Device="X3" DPName="DigitalOutput06" Kind="io"/>
+</LN>
+<LN ID="%QX.X3.DigitalOutput07" Type="BOOL">
+<Cons Device="X3" DPName="DigitalOutput07" Kind="io"/>
+</LN>
+<LN ID="%QX.X3.DigitalOutput08" Type="BOOL">
+<Cons Device="X3" DPName="DigitalOutput08" Kind="io"/>
+</LN>
+<LN ID="%QX.X3.DigitalOutput09" Type="BOOL">
+<Cons Device="X3" DPName="DigitalOutput09" Kind="io"/>
+</LN>
+<LN ID="%QX.X3.DigitalOutput10" Type="BOOL">
+<Cons Device="X3" DPName="DigitalOutput10" Kind="io"/>
+</LN>
+<LN ID="%QX.X3.DigitalOutput11" Type="BOOL">
+<Cons Device="X3" DPName="DigitalOutput11" Kind="io"/>
+</LN>
+<LN ID="%QX.X3.DigitalOutput12" Type="BOOL">
+<Cons Device="X3" DPName="DigitalOutput12" Kind="io"/>
+</LN>
+<LN ID="%IX.X3.StatusDigitalOutput01" Type="BOOL">
+<Prod Device="X3" DPName="StatusDigitalOutput01" Kind="io"/>
+</LN>
+<LN ID="%IX.X3.StatusDigitalOutput02" Type="BOOL">
+<Prod Device="X3" DPName="StatusDigitalOutput02" Kind="io"/>
+</LN>
+<LN ID="%IX.X3.StatusDigitalOutput03" Type="BOOL">
+<Prod Device="X3" DPName="StatusDigitalOutput03" Kind="io"/>
+</LN>
+<LN ID="%IX.X3.StatusDigitalOutput04" Type="BOOL">
+<Prod Device="X3" DPName="StatusDigitalOutput04" Kind="io"/>
+</LN>
+<LN ID="%IX.X3.StatusDigitalOutput05" Type="BOOL">
+<Prod Device="X3" DPName="StatusDigitalOutput05" Kind="io"/>
+</LN>
+<LN ID="%IX.X3.StatusDigitalOutput06" Type="BOOL">
+<Prod Device="X3" DPName="StatusDigitalOutput06" Kind="io"/>
+</LN>
+<LN ID="%IX.X3.StatusDigitalOutput07" Type="BOOL">
+<Prod Device="X3" DPName="StatusDigitalOutput07" Kind="io"/>
+</LN>
+<LN ID="%IX.X3.StatusDigitalOutput08" Type="BOOL">
+<Prod Device="X3" DPName="StatusDigitalOutput08" Kind="io"/>
+</LN>
+<LN ID="%IX.X3.StatusDigitalOutput09" Type="BOOL">
+<Prod Device="X3" DPName="StatusDigitalOutput09" Kind="io"/>
+</LN>
+<LN ID="%IX.X3.StatusDigitalOutput10" Type="BOOL">
+<Prod Device="X3" DPName="StatusDigitalOutput10" Kind="io"/>
+</LN>
+<LN ID="%IX.X3.StatusDigitalOutput11" Type="BOOL">
+<Prod Device="X3" DPName="StatusDigitalOutput11" Kind="io"/>
+</LN>
+<LN ID="%IX.X3.StatusDigitalOutput12" Type="BOOL">
+<Prod Device="X3" DPName="StatusDigitalOutput12" Kind="io"/>
+</LN>
+<LN ID="%IX.X3.StatusInput01" Type="BOOL">
+<Prod Device="X3" DPName="StatusInput01" Kind="io"/>
+</LN>
+</Links></IO>

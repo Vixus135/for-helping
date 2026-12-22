@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version="4.5.2.102"?>
+<ConfigInfo xmlns="http://br-automation.co.at/AS/BuildInfo">
+  <TaskClass
+    Name="Cyclic#1" />
+  <TaskClass
+    Name="Cyclic#2" />
+  <TaskClass
+    Name="Cyclic#3" />
+  <TaskClass
+    Name="Cyclic#4">
+    <Task
+      Name="Sensor_rea"
+      Disable="false"
+      Source="Sensor_reading"
+      Language="ANSIC">
+      <File
+        Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Sensor_reading\Types.typ" />
+      <File
+        Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Sensor_reading\Variables.var" />
+    </Task>
+    <Task
+      Name="Communicat"
+      Disable="false"
+      Source="Communication"
+      Language="ANSIC">
+      <File
+        Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Communication\Types.typ" />
+      <File
+        Path="C:\BrAutomation5\projects\Backup\rebelS1\Logical\Communication\Variables.var" />
+    </Task>
+  </TaskClass>
+  <TaskClass
+    Name="Cyclic#5" />
+  <TaskClass
+    Name="Cyclic#6" />
+  <TaskClass
+    Name="Cyclic#7" />
+  <TaskClass
+    Name="Cyclic#8" />
+</ConfigInfo>
